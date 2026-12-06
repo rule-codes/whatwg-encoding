@@ -7,10 +7,13 @@ extension WHATWG.Encoding.Encoding {
         switch Array(octets.prefix(3)) {
         case [0xEF, 0xBB, 0xBF]:
             return WHATWG.Encoding.Encoding.utf8.decode(withoutMark: octets.dropFirst(3))
+
         case let prefix where prefix.starts(with: [0xFE, 0xFF]):
             return WHATWG.Encoding.Encoding.utf16be.decode(withoutMark: octets.dropFirst(2))
+
         case let prefix where prefix.starts(with: [0xFF, 0xFE]):
             return WHATWG.Encoding.Encoding.utf16le.decode(withoutMark: octets.dropFirst(2))
+
         default:
             return decode(withoutMark: octets[...])
         }
@@ -20,12 +23,16 @@ extension WHATWG.Encoding.Encoding {
         switch self {
         case .utf8:
             return String(decoding: octets, as: UTF8.self)
+
         case .utf16be, .utf16le:
             return Self.utf16(octets, bigEndian: self == .utf16be)
+
         case .replacement:
             return octets.isEmpty ? "" : "\u{FFFD}"
+
         case .xUserDefined:
             return String(String.UnicodeScalarView(octets.map(Self.userDefined)))
+
         default:
             return String(String.UnicodeScalarView(octets.map { Self.single($0, index: index ?? []) }))
         }

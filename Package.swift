@@ -19,14 +19,14 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/whatwg", branch: "main"),
-        .package(url: "https://github.com/rule-codes/byte", branch: "main")
+        .package(url: "https://github.com/rule-codes/byte", branch: "main"),
     ],
     targets: [
         .target(
             name: "WHATWG Encoding",
             dependencies: [
                 .product(name: "WHATWG", package: "whatwg"),
-                .product(name: "Byte", package: "byte")
+                .product(name: "Byte", package: "byte"),
             ]
         ),
         .testTarget(
