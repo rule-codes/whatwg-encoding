@@ -1,10 +1,16 @@
 extension WHATWG.Encoding.Encoding {
 
     public init?(label: some StringProtocol) {
-        let whitespace: Set<Character> = [" ", "\t", "\n", "\u{0C}", "\r"]
-        let trimmed = label.drop { whitespace.contains($0) }.reversed().drop { whitespace.contains($0) }.reversed()
-        guard let encoding = Self.labels[String(trimmed).lowercased()] else { return nil }
+        guard
+            let first = label.firstIndex(where: { !Self.isWhitespace($0) }),
+            let last = label.lastIndex(where: { !Self.isWhitespace($0) }),
+            let encoding = Self.labels[String(label[first...last]).lowercased()]
+        else { return nil }
         self = encoding
+    }
+
+    private static func isWhitespace(_ character: Character) -> Bool {
+        character == " " || character == "\t" || character == "\n" || character == "\u{0C}" || character == "\r"
     }
 
     static let labels: [String: WHATWG.Encoding.Encoding] = [
