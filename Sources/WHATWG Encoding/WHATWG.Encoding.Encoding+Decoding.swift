@@ -3,7 +3,7 @@ public import Byte
 extension WHATWG.Encoding.Encoding {
 
     public func decode(_ bytes: some Swift.Collection<Byte>) -> String {
-        let octets = bytes.map(\.bitPattern)
+        let octets = bytes.map { $0.bitPattern }
         let first = octets.first
         let second = octets.count > 1 ? octets[1] : nil
         if first == 0xEF, second == 0xBB, octets.count > 2, octets[2] == 0xBF {
