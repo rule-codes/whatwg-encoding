@@ -108,7 +108,7 @@ extension `WHATWG.Encoding.Encoding Tests`.Test.`Edge Case` {
     @Test
     func `the replacement encoding yields one replacement character`() {
         #expect(WHATWG.Encoding.Encoding.replacement.decode(`WHATWG.Encoding.Encoding Tests`.Test.bytes([0x1B, 0x24])) == "\u{FFFD}")
-        #expect(WHATWG.Encoding.Encoding.replacement.decode([Byte]()) == "")
+        #expect(WHATWG.Encoding.Encoding.replacement.decode([Byte]()).isEmpty)
     }
 
     @Test
