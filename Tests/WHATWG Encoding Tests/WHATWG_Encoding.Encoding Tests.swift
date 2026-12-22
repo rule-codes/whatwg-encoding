@@ -113,6 +113,6 @@ extension `WHATWG.Encoding.Encoding Tests`.Test.`Edge Case` {
 
     @Test
     func `x user defined maps high bytes to the private use area`() {
-        #expect(WHATWG.Encoding.Encoding.xUserDefined.decode(`WHATWG.Encoding.Encoding Tests`.Test.bytes([0x80])) == "\u{F780}")
+        #expect(WHATWG.Encoding.Encoding.xUserDefined.decode(`WHATWG.Encoding.Encoding Tests`.Test.bytes([0x41, 0x80, 0xFF])) == "A\u{F780}\u{F7FF}")
     }
 }

@@ -20,44 +20,34 @@ extension WHATWG.Encoding.Encoding {
         if first == 0xFF, second == 0xFE {
             return WHATWG.Encoding.Encoding.utf16le.decode(withoutMark: octets.dropFirst(2))
         }
-        return decode(withoutMark: octets[...])
+        return decode(withoutMark: ArraySlice(octets))
     }
 
     func decode(withoutMark octets: ArraySlice<UInt8>) -> String {
+        if let index { return Self.text(octets, index: index) }
         switch self {
-        case .utf8:
-            return String(decoding: octets, as: UTF8.self)
-
         case .utf16be, .utf16le:
             return Self.utf16(octets, bigEndian: self == .utf16be)
 
         case .replacement:
             return octets.isEmpty ? "" : "\u{FFFD}"
 
-        case .xUserDefined:
-            return Self.text(octets) { Self.userDefined($0) }
-
         default:
-            let table = index ?? []
-            return Self.text(octets) { Self.single($0, index: table) }
+            return String(decoding: octets, as: UTF8.self)
         }
     }
 
-    static func text(_ octets: ArraySlice<UInt8>, _ scalar: (UInt8) -> Unicode.Scalar) -> String {
+    static func text(_ octets: ArraySlice<UInt8>, index: [Unicode.Scalar?]) -> String {
         var text = String()
         text.reserveCapacity(octets.count)
         for octet in octets {
-            text.unicodeScalars.append(scalar(octet))
+            text.unicodeScalars.append(single(octet, index: index))
         }
         return text
     }
 
     static func single(_ octet: UInt8, index: [Unicode.Scalar?]) -> Unicode.Scalar {
         octet < 0x80 ? Unicode.Scalar(octet) : index[Int(octet - 0x80)] ?? "\u{FFFD}"
-    }
-
-    static func userDefined(_ octet: UInt8) -> Unicode.Scalar {
-        octet < 0x80 ? Unicode.Scalar(octet) : Unicode.Scalar(0xF780 + UInt32(octet - 0x80)) ?? "\u{FFFD}"
     }
 
     static func utf16(_ octets: ArraySlice<UInt8>, bigEndian: Bool) -> String {

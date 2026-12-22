@@ -30,7 +30,8 @@ extension WHATWG.Encoding.Encoding {
         case .windows1257: WHATWG.Encoding.Index.windows1257
         case .windows1258: WHATWG.Encoding.Index.windows1258
         case .xMacCyrillic: WHATWG.Encoding.Index.xMacCyrillic
-        case .utf8, .replacement, .utf16be, .utf16le, .xUserDefined: nil
+        case .xUserDefined: WHATWG.Encoding.Index.xUserDefined
+        case .utf8, .replacement, .utf16be, .utf16le: nil
         }
     }
 }
