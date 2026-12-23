@@ -2,15 +2,25 @@ extension WHATWG.Encoding.Encoding {
 
     public init?(label: some StringProtocol) {
         guard
+            label.utf8.allSatisfy({ $0 < 0x80 }),
             let first = label.firstIndex(where: { !Self.isWhitespace($0) }),
             let last = label.lastIndex(where: { !Self.isWhitespace($0) }),
-            let encoding = Self.labels[String(label[first...last]).lowercased()]
+            let encoding = Self.encoding(String(label[first...last]).lowercased())
         else { return nil }
         self = encoding
     }
 
+    private static func encoding(_ label: String) -> WHATWG.Encoding.Encoding? {
+        #if Multibyte
+            labels[label] ?? multibyteLabels[label]
+        #else
+            labels[label]
+        #endif
+    }
+
     private static func isWhitespace(_ character: Character) -> Bool {
         character == " " || character == "\t" || character == "\n" || character == "\u{0C}" || character == "\r"
+            || character == "\r\n"
     }
 
     static let labels: [String: WHATWG.Encoding.Encoding] = [

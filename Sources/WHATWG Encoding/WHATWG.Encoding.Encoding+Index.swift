@@ -32,6 +32,10 @@ extension WHATWG.Encoding.Encoding {
         case .xMacCyrillic: WHATWG.Encoding.Index.xMacCyrillic
         case .xUserDefined: WHATWG.Encoding.Index.xUserDefined
         case .utf8, .replacement, .utf16be, .utf16le: nil
+
+        #if Multibyte
+            case .gbk, .gb18030, .big5, .euc_jp, .iso2022_jp, .shift_jis, .euc_kr: nil
+        #endif
         }
     }
 }

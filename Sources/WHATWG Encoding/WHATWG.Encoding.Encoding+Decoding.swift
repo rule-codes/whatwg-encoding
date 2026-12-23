@@ -32,6 +32,26 @@ extension WHATWG.Encoding.Encoding {
         case .replacement:
             return octets.isEmpty ? "" : "\u{FFFD}"
 
+        #if Multibyte
+            case .gbk, .gb18030:
+                return Self.multibyte(octets, next: Self.gb18030)
+
+            case .big5:
+                return Self.multibyte(octets, next: Self.big5)
+
+            case .euc_jp:
+                return Self.multibyte(octets, next: Self.eucJP)
+
+            case .iso2022_jp:
+                return Self.iso2022JP(octets)
+
+            case .shift_jis:
+                return Self.multibyte(octets, next: Self.shiftJIS)
+
+            case .euc_kr:
+                return Self.multibyte(octets, next: Self.eucKR)
+        #endif
+
         default:
             return String(decoding: octets, as: UTF8.self)
         }

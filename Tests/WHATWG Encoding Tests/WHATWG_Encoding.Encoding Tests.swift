@@ -87,7 +87,17 @@ extension `WHATWG.Encoding.Encoding Tests`.Test.`Edge Case` {
     @Test
     func `an unknown or unsupported label has no encoding`() {
         #expect(WHATWG.Encoding.Encoding(label: "no-such-charset") == nil)
-        #expect(WHATWG.Encoding.Encoding(label: "shift_jis") == nil)
+        #if !Multibyte
+            #expect(WHATWG.Encoding.Encoding(label: "shift_jis") == nil)
+        #endif
+    }
+
+    @Test
+    func `only ASCII whitespace is trimmed and only ASCII letters are lowered`() {
+        #expect(WHATWG.Encoding.Encoding(label: "\r\n\u{0C}utf-8\r\n") == .utf8)
+        #expect(WHATWG.Encoding.Encoding(label: "\u{00A0}utf-8") == nil)
+        #expect(WHATWG.Encoding.Encoding(label: "\u{212A}oi8-r") == nil)
+        #expect(WHATWG.Encoding.Encoding(label: " \t") == nil)
     }
 
     @Test

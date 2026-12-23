@@ -35,6 +35,16 @@ extension WHATWG.Encoding.Encoding {
         case .utf16be: "UTF-16BE"
         case .utf16le: "UTF-16LE"
         case .xUserDefined: "x-user-defined"
+
+        #if Multibyte
+            case .gbk: "GBK"
+            case .gb18030: "gb18030"
+            case .big5: "Big5"
+            case .euc_jp: "EUC-JP"
+            case .iso2022_jp: "ISO-2022-JP"
+            case .shift_jis: "Shift_JIS"
+            case .euc_kr: "EUC-KR"
+        #endif
         }
     }
 }

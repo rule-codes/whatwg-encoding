@@ -19,6 +19,10 @@
             Self.record("WHATWG.Encoding.Encoding.decode(_:) windows-1252", expected: 1) {
                 Benchmark.consume(WHATWG.Encoding.Encoding.windows1252.decode(latin))
             }
+            let kanji: [Byte] = [0x93, 0xFA, 0x96, 0x7B].map(Byte.init(bitPattern:))
+            Self.record("WHATWG.Encoding.Encoding.decode(_:) Shift_JIS", expected: 1) {
+                Benchmark.consume(WHATWG.Encoding.Encoding.shift_jis.decode(kanji))
+            }
         }
     }
 #endif

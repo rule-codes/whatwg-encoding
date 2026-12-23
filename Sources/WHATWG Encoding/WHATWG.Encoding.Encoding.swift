@@ -67,5 +67,21 @@ extension WHATWG.Encoding {
         case utf16le
 
         case xUserDefined
+
+        #if Multibyte
+            case gbk
+
+            case gb18030
+
+            case big5
+
+            case euc_jp
+
+            case iso2022_jp
+
+            case shift_jis
+
+            case euc_kr
+        #endif
     }
 }
