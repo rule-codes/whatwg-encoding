@@ -1,6 +1,6 @@
 #if Multibyte
     import Byte
-    import NIST_FIPS_180_4
+    import NIST_FIPS_180
     import Testing
     import WHATWG_Encoding
 
@@ -22,7 +22,7 @@
             identifier(list: "[" + entries.map { $0.map { String($0) } ?? "None" }.joined(separator: ", ") + "]")
         }
 
-        static func identifier(list: String) -> String { NIST.FIPS.`180-4`.SHA256.digest([Byte](utf8: list)).hex }
+        static func identifier(list: String) -> String { NIST.FIPS.`180`.SHA256.digest([Byte](utf8: list)).hex }
 
         static func octets(_ values: Int...) -> [UInt8] {
             values.map(UInt8.init)
