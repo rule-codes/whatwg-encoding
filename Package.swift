@@ -24,7 +24,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/whatwg", branch: "main"),
+        .package(url: "https://github.com/rule-codes/whatwg-publications", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/nist-fips-180", branch: "main"),
     ],
@@ -32,7 +32,7 @@ let package = Package(
         .target(
             name: "WHATWG Encoding",
             dependencies: [
-                .product(name: "WHATWG", package: "whatwg"),
+                .product(name: "WHATWG", package: "whatwg-publications"),
                 .product(name: "Byte", package: "byte"),
             ]
         ),
