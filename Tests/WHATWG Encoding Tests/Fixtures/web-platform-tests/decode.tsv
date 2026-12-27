@@ -1,0 +1,1985 @@
+error	utf-8	ff		textdecoder-fatal.any.js
+error	utf-8	c0		textdecoder-fatal.any.js
+error	utf-8	e0		textdecoder-fatal.any.js
+error	utf-8	c000		textdecoder-fatal.any.js
+error	utf-8	c0c0		textdecoder-fatal.any.js
+error	utf-8	e000		textdecoder-fatal.any.js
+error	utf-8	e0c0		textdecoder-fatal.any.js
+error	utf-8	e08000		textdecoder-fatal.any.js
+error	utf-8	e080c0		textdecoder-fatal.any.js
+error	utf-8	fc8080808080		textdecoder-fatal.any.js
+error	utf-8	fe8080808080		textdecoder-fatal.any.js
+error	utf-8	c080		textdecoder-fatal.any.js
+error	utf-8	e08080		textdecoder-fatal.any.js
+error	utf-8	f0808080		textdecoder-fatal.any.js
+error	utf-8	f880808080		textdecoder-fatal.any.js
+error	utf-8	c1bf		textdecoder-fatal.any.js
+error	utf-8	e081bf		textdecoder-fatal.any.js
+error	utf-8	f08081bf		textdecoder-fatal.any.js
+error	utf-8	f8808081bf		textdecoder-fatal.any.js
+error	utf-8	fc80808081bf		textdecoder-fatal.any.js
+error	utf-8	e09fbf		textdecoder-fatal.any.js
+error	utf-8	f0809fbf		textdecoder-fatal.any.js
+error	utf-8	f880809fbf		textdecoder-fatal.any.js
+error	utf-8	fc8080809fbf		textdecoder-fatal.any.js
+error	utf-8	f08fbfbf		textdecoder-fatal.any.js
+error	utf-8	f8808fbfbf		textdecoder-fatal.any.js
+error	utf-8	fc80808fbfbf		textdecoder-fatal.any.js
+error	utf-8	f8848fbfbf		textdecoder-fatal.any.js
+error	utf-8	fc80848fbfbf		textdecoder-fatal.any.js
+error	utf-8	eda080		textdecoder-fatal.any.js
+error	utf-8	edb080		textdecoder-fatal.any.js
+error	utf-8	eda080edb080		textdecoder-fatal.any.js
+error	utf-16le	00		textdecoder-fatal.any.js
+text	utf-8	e299a5	2665	textdecoder-fatal.any.js
+error	utf-8	e299		textdecoder-fatal.any.js
+text	utf-8	7ac2a2e6b0b4f09d849ef48fbfbd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-8	efbbbf7ac2a2e6b0b4f09d849ef48fbfbd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-8	fffe7ac2a2e6b0b4f09d849ef48fbfbd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-8	feff7ac2a2e6b0b4f09d849ef48fbfbd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-16le	7a00a200346c34d81eddffdbfddf	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-16le	fffe7a00a200346c34d81eddffdbfddf	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-16le	efbbbf7a00a200346c34d81eddffdbfddf	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-16le	feff7a00a200346c34d81eddffdbfddf	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-16be	007a00a26c34d834dd1edbffdffd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-16be	feff007a00a26c34d834dd1edbffdffd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-16be	efbbbf007a00a26c34d834dd1edbffdffd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+not	utf-16be	fffe007a00a26c34d834dd1edbffdffd	007A 00A2 6C34 1D11E 10FFFD	textdecoder-byte-order-marks.any.js
+text	utf-8	f0	FFFD	textdecoder-eof.any.js
+text	utf-8	f09f	FFFD	textdecoder-eof.any.js
+text	utf-8	f09f92	FFFD	textdecoder-eof.any.js
+text	utf-8	f09f41	FFFD 0041	textdecoder-eof.any.js
+text	utf-8	f04142	FFFD 0041 0042	textdecoder-eof.any.js
+text	utf-8	f041f0	FFFD 0041 FFFD	textdecoder-eof.any.js
+text	utf-8	f08f92	FFFD FFFD FFFD	textdecoder-eof.any.js
+text	Big5	8140	FFFD 0040	textdecoder-eof.any.js
+text	Big5	8181	FFFD	textdecoder-eof.any.js
+text	Big5	878740	FFFD 0040	textdecoder-eof.any.js
+text	utf-16le	00d8	FFFD	textdecoder-utf16-surrogates.any.js
+error	utf-16le	00d8		textdecoder-utf16-surrogates.any.js
+text	utf-16le	00dc	FFFD	textdecoder-utf16-surrogates.any.js
+error	utf-16le	00dc		textdecoder-utf16-surrogates.any.js
+text	utf-16le	00d80000	FFFD 0000	textdecoder-utf16-surrogates.any.js
+error	utf-16le	00d80000		textdecoder-utf16-surrogates.any.js
+text	utf-16le	00dc0000	FFFD 0000	textdecoder-utf16-surrogates.any.js
+error	utf-16le	00dc0000		textdecoder-utf16-surrogates.any.js
+text	utf-16le	00dc00d8	FFFD FFFD	textdecoder-utf16-surrogates.any.js
+error	utf-16le	00dc00d8		textdecoder-utf16-surrogates.any.js
+text	utf-8	efbbbf616263	0061 0062 0063	textdecoder-ignorebom.any.js
+text	utf-16le	fffe610062006300	0061 0062 0063	textdecoder-ignorebom.any.js
+text	utf-16be	feff006100620063	0061 0062 0063	textdecoder-ignorebom.any.js
+error	ISO-8859-3	a5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	ae		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	be		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	c3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	d0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	e3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-3	f0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	a9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	aa		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	ab		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	ae		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	af		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	b9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	ba		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	bc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	bd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	be		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	c0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	db		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	dc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	dd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	de		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	df		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	f9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	fa		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	fb		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	fc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	fd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	fe		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-6	ff		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-7	ae		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-7	d2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-7	ff		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	a1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	bf		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	c9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	ca		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	cb		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	cc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	cd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	ce		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	cf		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	d9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	da		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	db		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	dc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	dd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	de		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	fb		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	fc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8	ff		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	a1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	bf		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	c9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	ca		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	cb		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	cc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	cd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	ce		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	cf		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d0		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d1		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d2		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d3		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d4		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d5		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d6		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d7		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d8		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	d9		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	da		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	db		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	dc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	dd		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	de		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	fb		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	fc		textdecoder-fatal-single-byte.any.js
+error	ISO-8859-8-I	ff		textdecoder-fatal-single-byte.any.js
+error	windows-874	db		textdecoder-fatal-single-byte.any.js
+error	windows-874	dc		textdecoder-fatal-single-byte.any.js
+error	windows-874	dd		textdecoder-fatal-single-byte.any.js
+error	windows-874	de		textdecoder-fatal-single-byte.any.js
+error	windows-874	fc		textdecoder-fatal-single-byte.any.js
+error	windows-874	fd		textdecoder-fatal-single-byte.any.js
+error	windows-874	fe		textdecoder-fatal-single-byte.any.js
+error	windows-874	ff		textdecoder-fatal-single-byte.any.js
+error	windows-1253	aa		textdecoder-fatal-single-byte.any.js
+error	windows-1253	d2		textdecoder-fatal-single-byte.any.js
+error	windows-1253	ff		textdecoder-fatal-single-byte.any.js
+error	windows-1255	d9		textdecoder-fatal-single-byte.any.js
+error	windows-1255	da		textdecoder-fatal-single-byte.any.js
+error	windows-1255	db		textdecoder-fatal-single-byte.any.js
+error	windows-1255	dc		textdecoder-fatal-single-byte.any.js
+error	windows-1255	dd		textdecoder-fatal-single-byte.any.js
+error	windows-1255	de		textdecoder-fatal-single-byte.any.js
+error	windows-1255	df		textdecoder-fatal-single-byte.any.js
+error	windows-1255	fb		textdecoder-fatal-single-byte.any.js
+error	windows-1255	fc		textdecoder-fatal-single-byte.any.js
+error	windows-1255	ff		textdecoder-fatal-single-byte.any.js
+error	windows-1257	a1		textdecoder-fatal-single-byte.any.js
+error	windows-1257	a5		textdecoder-fatal-single-byte.any.js
+text	utf-8	7ac2a2e6b0b4f09d849eefa3bff48fbfbdefbfbe	007A 00A2 6C34 1D11E F8FF 10FFFD FFFE	api-basics.any.js
+text	utf-16le	7a00a200346c34d81eddfff8ffdbfddffeff	007A 00A2 6C34 1D11E F8FF 10FFFD FFFE	api-basics.any.js
+text	utf-16be	007a00a26c34d834dd1ef8ffdbffdffdfffe	007A 00A2 6C34 1D11E F8FF 10FFFD FFFE	api-basics.any.js
+text	utf-16	7a00a200346c34d81eddfff8ffdbfddffeff	007A 00A2 6C34 1D11E F8FF 10FFFD FFFE	api-basics.any.js
+text	utf-8	00feff	0000 FFFD FFFD	textdecoder-mistakes.any.js
+text	utf-8	80	FFFD	textdecoder-mistakes.any.js
+text	utf-8	f09080	FFFD	textdecoder-mistakes.any.js
+text	utf-8	f08080	FFFD FFFD FFFD	textdecoder-mistakes.any.js
+text	utf-16le	6100620000d877007800	0061 0062 FFFD 0077 0078	textdecoder-mistakes.any.js
+text	utf-16le	00d8	FFFD	textdecoder-mistakes.any.js
+text	utf-16le	00d800d8	FFFD FFFD	textdecoder-mistakes.any.js
+text	utf-16le	61006200ffdf77007800	0061 0062 FFFD 0077 0078	textdecoder-mistakes.any.js
+text	utf-16le	ffdf00d8	FFFD FFFD	textdecoder-mistakes.any.js
+text	utf-16be	00610062d80000770078	0061 0062 FFFD 0077 0078	textdecoder-mistakes.any.js
+text	utf-16be	d800	FFFD	textdecoder-mistakes.any.js
+text	utf-16be	d800d800	FFFD FFFD	textdecoder-mistakes.any.js
+text	utf-16be	00610062dfff00770078	0061 0062 FFFD 0077 0078	textdecoder-mistakes.any.js
+text	utf-16be	dfffd800	FFFD FFFD	textdecoder-mistakes.any.js
+text	windows-1252	00	0000	textdecoder-mistakes.any.js
+text	windows-1252	1a	001A	textdecoder-mistakes.any.js
+text	windows-1252	1c	001C	textdecoder-mistakes.any.js
+text	windows-1252	42	0042	textdecoder-mistakes.any.js
+text	windows-1252	7f	007F	textdecoder-mistakes.any.js
+text	ibm866	00	0000	textdecoder-mistakes.any.js
+text	ibm866	1a	001A	textdecoder-mistakes.any.js
+text	ibm866	1c	001C	textdecoder-mistakes.any.js
+text	ibm866	42	0042	textdecoder-mistakes.any.js
+text	ibm866	7f	007F	textdecoder-mistakes.any.js
+text	gbk	00	0000	textdecoder-mistakes.any.js
+text	gbk	1a	001A	textdecoder-mistakes.any.js
+text	gbk	1c	001C	textdecoder-mistakes.any.js
+text	gbk	42	0042	textdecoder-mistakes.any.js
+text	gbk	7f	007F	textdecoder-mistakes.any.js
+text	gb18030	00	0000	textdecoder-mistakes.any.js
+text	gb18030	1a	001A	textdecoder-mistakes.any.js
+text	gb18030	1c	001C	textdecoder-mistakes.any.js
+text	gb18030	42	0042	textdecoder-mistakes.any.js
+text	gb18030	7f	007F	textdecoder-mistakes.any.js
+text	big5	00	0000	textdecoder-mistakes.any.js
+text	big5	1a	001A	textdecoder-mistakes.any.js
+text	big5	1c	001C	textdecoder-mistakes.any.js
+text	big5	42	0042	textdecoder-mistakes.any.js
+text	big5	7f	007F	textdecoder-mistakes.any.js
+text	euc-jp	00	0000	textdecoder-mistakes.any.js
+text	euc-jp	1a	001A	textdecoder-mistakes.any.js
+text	euc-jp	1c	001C	textdecoder-mistakes.any.js
+text	euc-jp	42	0042	textdecoder-mistakes.any.js
+text	euc-jp	7f	007F	textdecoder-mistakes.any.js
+text	shift_jis	00	0000	textdecoder-mistakes.any.js
+text	shift_jis	1a	001A	textdecoder-mistakes.any.js
+text	shift_jis	1c	001C	textdecoder-mistakes.any.js
+text	shift_jis	42	0042	textdecoder-mistakes.any.js
+text	shift_jis	7f	007F	textdecoder-mistakes.any.js
+text	euc-kr	00	0000	textdecoder-mistakes.any.js
+text	euc-kr	1a	001A	textdecoder-mistakes.any.js
+text	euc-kr	1c	001C	textdecoder-mistakes.any.js
+text	euc-kr	42	0042	textdecoder-mistakes.any.js
+text	euc-kr	7f	007F	textdecoder-mistakes.any.js
+at 0	windows-874	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-874	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-874	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-874	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-874	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-874	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-874	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-874	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-874	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-874	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-874	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-874	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-874	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-874	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-874	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-874	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-874	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-874	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-874	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-874	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-874	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-874	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-874	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-874	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-874	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-874	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-874	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-874	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-874	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-874	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-874	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-874	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-874	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1250	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1250	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1250	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1250	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1250	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1250	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1250	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1250	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1250	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1250	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1250	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1250	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1250	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1250	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1250	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1250	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1250	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1250	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1250	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1250	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1250	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1250	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1250	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1250	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1250	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1250	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1250	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1250	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1250	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1250	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1250	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1250	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1250	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1252	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1252	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1252	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1252	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1252	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1252	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1252	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1252	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1252	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1252	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1252	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1252	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1252	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1252	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1252	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1252	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1252	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1252	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1252	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1252	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1252	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1252	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1252	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1252	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1252	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1252	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1252	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1252	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1252	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1252	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1252	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1252	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1252	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1253	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1253	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1253	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1253	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1253	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1253	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1253	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1253	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1253	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1253	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1253	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1253	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1253	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1253	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1253	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1253	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1253	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1253	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1253	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1253	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1253	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1253	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1253	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1253	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1253	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1253	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1253	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1253	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1253	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1253	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1253	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1253	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1253	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1254	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1254	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1254	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1254	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1254	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1254	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1254	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1254	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1254	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1254	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1254	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1254	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1254	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1254	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1254	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1254	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1254	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1254	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1254	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1254	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1254	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1254	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1254	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1254	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1254	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1254	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1254	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1254	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1254	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1254	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1254	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1254	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1254	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1255	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1255	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1255	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1255	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1255	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1255	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1255	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1255	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1255	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1255	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1255	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1255	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1255	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1255	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1255	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1255	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1255	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1255	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1255	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1255	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1255	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1255	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1255	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1255	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1255	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1255	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1255	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1255	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1255	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1255	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1255	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1255	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1255	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1257	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1257	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1257	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1257	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1257	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1257	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1257	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1257	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1257	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1257	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1257	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1257	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1257	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1257	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1257	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1257	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1257	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1257	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1257	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1257	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1257	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1257	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1257	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1257	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1257	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1257	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1257	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1257	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1257	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1257	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1257	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1257	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1257	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	windows-1258	80	20AC	textdecoder-mistakes.any.js
+at 1	windows-1258	0080	20AC	textdecoder-mistakes.any.js
+at 2	windows-1258	000080	20AC	textdecoder-mistakes.any.js
+at 3	windows-1258	00000080	20AC	textdecoder-mistakes.any.js
+at 4	windows-1258	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	windows-1258	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	windows-1258	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	windows-1258	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	windows-1258	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	windows-1258	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	windows-1258	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	windows-1258	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	windows-1258	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	windows-1258	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	windows-1258	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	windows-1258	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	windows-1258	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	windows-1258	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	windows-1258	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	windows-1258	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	windows-1258	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	windows-1258	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	windows-1258	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	windows-1258	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	windows-1258	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	windows-1258	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	windows-1258	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	windows-1258	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	windows-1258	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	windows-1258	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	windows-1258	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	windows-1258	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	windows-1258	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	latin1	80	20AC	textdecoder-mistakes.any.js
+at 1	latin1	0080	20AC	textdecoder-mistakes.any.js
+at 2	latin1	000080	20AC	textdecoder-mistakes.any.js
+at 3	latin1	00000080	20AC	textdecoder-mistakes.any.js
+at 4	latin1	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	latin1	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	latin1	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	latin1	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	latin1	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	latin1	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	latin1	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	latin1	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	latin1	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	latin1	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	latin1	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	latin1	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	latin1	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	latin1	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	latin1	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	latin1	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	latin1	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	latin1	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	latin1	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	latin1	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	latin1	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	latin1	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	latin1	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	latin1	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	latin1	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	latin1	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	latin1	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	latin1	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	latin1	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 0	ascii	80	20AC	textdecoder-mistakes.any.js
+at 1	ascii	0080	20AC	textdecoder-mistakes.any.js
+at 2	ascii	000080	20AC	textdecoder-mistakes.any.js
+at 3	ascii	00000080	20AC	textdecoder-mistakes.any.js
+at 4	ascii	0000000080	20AC	textdecoder-mistakes.any.js
+at 5	ascii	000000000080	20AC	textdecoder-mistakes.any.js
+at 6	ascii	00000000000080	20AC	textdecoder-mistakes.any.js
+at 7	ascii	0000000000000080	20AC	textdecoder-mistakes.any.js
+at 8	ascii	000000000000000080	20AC	textdecoder-mistakes.any.js
+at 9	ascii	00000000000000000080	20AC	textdecoder-mistakes.any.js
+at 10	ascii	0000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 11	ascii	000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 12	ascii	00000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 13	ascii	0000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 14	ascii	000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 15	ascii	00000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 16	ascii	0000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 17	ascii	000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 18	ascii	00000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 19	ascii	0000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 20	ascii	000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 21	ascii	00000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 22	ascii	0000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 23	ascii	000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 24	ascii	00000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 25	ascii	0000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 26	ascii	000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 27	ascii	00000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 28	ascii	0000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 29	ascii	000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 30	ascii	00000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 31	ascii	0000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+at 32	ascii	000000000000000000000000000000000000000000000000000000000000000080	20AC	textdecoder-mistakes.any.js
+text	utf-16le	000000	0000 FFFD	textdecoder-mistakes.any.js
+text	utf-16le	2a0000	002A FFFD	textdecoder-mistakes.any.js
+text	utf-16le	00d800	FFFD	textdecoder-mistakes.any.js
+text	utf-16le	00d8d8	FFFD	textdecoder-mistakes.any.js
+text	utf-16be	000000	0000 FFFD	textdecoder-mistakes.any.js
+text	utf-16be	002a00	002A FFFD	textdecoder-mistakes.any.js
+text	utf-16be	d80000	FFFD	textdecoder-mistakes.any.js
+text	utf-16be	d800d8	FFFD	textdecoder-mistakes.any.js
+text	windows-1252	80	20AC	textdecoder-mistakes.any.js
+text	windows-1252	81	0081	textdecoder-mistakes.any.js
+text	windows-1252	82	201A	textdecoder-mistakes.any.js
+text	windows-1252	83	0192	textdecoder-mistakes.any.js
+text	windows-1252	84	201E	textdecoder-mistakes.any.js
+text	windows-1252	85	2026	textdecoder-mistakes.any.js
+text	windows-1252	86	2020	textdecoder-mistakes.any.js
+text	windows-1252	87	2021	textdecoder-mistakes.any.js
+text	windows-1252	88	02C6	textdecoder-mistakes.any.js
+text	windows-1252	89	2030	textdecoder-mistakes.any.js
+text	windows-1252	8a	0160	textdecoder-mistakes.any.js
+text	windows-1252	8b	2039	textdecoder-mistakes.any.js
+text	windows-1252	8c	0152	textdecoder-mistakes.any.js
+text	windows-1252	8d	008D	textdecoder-mistakes.any.js
+text	windows-1252	8e	017D	textdecoder-mistakes.any.js
+text	windows-1252	8f	008F	textdecoder-mistakes.any.js
+text	windows-1252	90	0090	textdecoder-mistakes.any.js
+text	windows-1252	91	2018	textdecoder-mistakes.any.js
+text	windows-1252	92	2019	textdecoder-mistakes.any.js
+text	windows-1252	93	201C	textdecoder-mistakes.any.js
+text	windows-1252	94	201D	textdecoder-mistakes.any.js
+text	windows-1252	95	2022	textdecoder-mistakes.any.js
+text	windows-1252	96	2013	textdecoder-mistakes.any.js
+text	windows-1252	97	2014	textdecoder-mistakes.any.js
+text	windows-1252	98	02DC	textdecoder-mistakes.any.js
+text	windows-1252	99	2122	textdecoder-mistakes.any.js
+text	windows-1252	9a	0161	textdecoder-mistakes.any.js
+text	windows-1252	9b	203A	textdecoder-mistakes.any.js
+text	windows-1252	9c	0153	textdecoder-mistakes.any.js
+text	windows-1252	9d	009D	textdecoder-mistakes.any.js
+text	windows-1252	9e	017E	textdecoder-mistakes.any.js
+text	windows-1252	9f	0178	textdecoder-mistakes.any.js
+text	latin1	80	20AC	textdecoder-mistakes.any.js
+text	latin1	81	0081	textdecoder-mistakes.any.js
+text	latin1	82	201A	textdecoder-mistakes.any.js
+text	latin1	83	0192	textdecoder-mistakes.any.js
+text	latin1	84	201E	textdecoder-mistakes.any.js
+text	latin1	85	2026	textdecoder-mistakes.any.js
+text	latin1	86	2020	textdecoder-mistakes.any.js
+text	latin1	87	2021	textdecoder-mistakes.any.js
+text	latin1	88	02C6	textdecoder-mistakes.any.js
+text	latin1	89	2030	textdecoder-mistakes.any.js
+text	latin1	8a	0160	textdecoder-mistakes.any.js
+text	latin1	8b	2039	textdecoder-mistakes.any.js
+text	latin1	8c	0152	textdecoder-mistakes.any.js
+text	latin1	8d	008D	textdecoder-mistakes.any.js
+text	latin1	8e	017D	textdecoder-mistakes.any.js
+text	latin1	8f	008F	textdecoder-mistakes.any.js
+text	latin1	90	0090	textdecoder-mistakes.any.js
+text	latin1	91	2018	textdecoder-mistakes.any.js
+text	latin1	92	2019	textdecoder-mistakes.any.js
+text	latin1	93	201C	textdecoder-mistakes.any.js
+text	latin1	94	201D	textdecoder-mistakes.any.js
+text	latin1	95	2022	textdecoder-mistakes.any.js
+text	latin1	96	2013	textdecoder-mistakes.any.js
+text	latin1	97	2014	textdecoder-mistakes.any.js
+text	latin1	98	02DC	textdecoder-mistakes.any.js
+text	latin1	99	2122	textdecoder-mistakes.any.js
+text	latin1	9a	0161	textdecoder-mistakes.any.js
+text	latin1	9b	203A	textdecoder-mistakes.any.js
+text	latin1	9c	0153	textdecoder-mistakes.any.js
+text	latin1	9d	009D	textdecoder-mistakes.any.js
+text	latin1	9e	017E	textdecoder-mistakes.any.js
+text	latin1	9f	0178	textdecoder-mistakes.any.js
+text	ascii	80	20AC	textdecoder-mistakes.any.js
+text	ascii	81	0081	textdecoder-mistakes.any.js
+text	ascii	82	201A	textdecoder-mistakes.any.js
+text	ascii	83	0192	textdecoder-mistakes.any.js
+text	ascii	84	201E	textdecoder-mistakes.any.js
+text	ascii	85	2026	textdecoder-mistakes.any.js
+text	ascii	86	2020	textdecoder-mistakes.any.js
+text	ascii	87	2021	textdecoder-mistakes.any.js
+text	ascii	88	02C6	textdecoder-mistakes.any.js
+text	ascii	89	2030	textdecoder-mistakes.any.js
+text	ascii	8a	0160	textdecoder-mistakes.any.js
+text	ascii	8b	2039	textdecoder-mistakes.any.js
+text	ascii	8c	0152	textdecoder-mistakes.any.js
+text	ascii	8d	008D	textdecoder-mistakes.any.js
+text	ascii	8e	017D	textdecoder-mistakes.any.js
+text	ascii	8f	008F	textdecoder-mistakes.any.js
+text	ascii	90	0090	textdecoder-mistakes.any.js
+text	ascii	91	2018	textdecoder-mistakes.any.js
+text	ascii	92	2019	textdecoder-mistakes.any.js
+text	ascii	93	201C	textdecoder-mistakes.any.js
+text	ascii	94	201D	textdecoder-mistakes.any.js
+text	ascii	95	2022	textdecoder-mistakes.any.js
+text	ascii	96	2013	textdecoder-mistakes.any.js
+text	ascii	97	2014	textdecoder-mistakes.any.js
+text	ascii	98	02DC	textdecoder-mistakes.any.js
+text	ascii	99	2122	textdecoder-mistakes.any.js
+text	ascii	9a	0161	textdecoder-mistakes.any.js
+text	ascii	9b	203A	textdecoder-mistakes.any.js
+text	ascii	9c	0153	textdecoder-mistakes.any.js
+text	ascii	9d	009D	textdecoder-mistakes.any.js
+text	ascii	9e	017E	textdecoder-mistakes.any.js
+text	ascii	9f	0178	textdecoder-mistakes.any.js
+text	x-user-defined	00	0000	textdecoder-mistakes.any.js
+text	x-user-defined	01	0001	textdecoder-mistakes.any.js
+text	x-user-defined	02	0002	textdecoder-mistakes.any.js
+text	x-user-defined	03	0003	textdecoder-mistakes.any.js
+text	x-user-defined	04	0004	textdecoder-mistakes.any.js
+text	x-user-defined	05	0005	textdecoder-mistakes.any.js
+text	x-user-defined	06	0006	textdecoder-mistakes.any.js
+text	x-user-defined	07	0007	textdecoder-mistakes.any.js
+text	x-user-defined	08	0008	textdecoder-mistakes.any.js
+text	x-user-defined	09	0009	textdecoder-mistakes.any.js
+text	x-user-defined	0a	000A	textdecoder-mistakes.any.js
+text	x-user-defined	0b	000B	textdecoder-mistakes.any.js
+text	x-user-defined	0c	000C	textdecoder-mistakes.any.js
+text	x-user-defined	0d	000D	textdecoder-mistakes.any.js
+text	x-user-defined	0e	000E	textdecoder-mistakes.any.js
+text	x-user-defined	0f	000F	textdecoder-mistakes.any.js
+text	x-user-defined	10	0010	textdecoder-mistakes.any.js
+text	x-user-defined	11	0011	textdecoder-mistakes.any.js
+text	x-user-defined	12	0012	textdecoder-mistakes.any.js
+text	x-user-defined	13	0013	textdecoder-mistakes.any.js
+text	x-user-defined	14	0014	textdecoder-mistakes.any.js
+text	x-user-defined	15	0015	textdecoder-mistakes.any.js
+text	x-user-defined	16	0016	textdecoder-mistakes.any.js
+text	x-user-defined	17	0017	textdecoder-mistakes.any.js
+text	x-user-defined	18	0018	textdecoder-mistakes.any.js
+text	x-user-defined	19	0019	textdecoder-mistakes.any.js
+text	x-user-defined	1a	001A	textdecoder-mistakes.any.js
+text	x-user-defined	1b	001B	textdecoder-mistakes.any.js
+text	x-user-defined	1c	001C	textdecoder-mistakes.any.js
+text	x-user-defined	1d	001D	textdecoder-mistakes.any.js
+text	x-user-defined	1e	001E	textdecoder-mistakes.any.js
+text	x-user-defined	1f	001F	textdecoder-mistakes.any.js
+text	x-user-defined	20	0020	textdecoder-mistakes.any.js
+text	x-user-defined	21	0021	textdecoder-mistakes.any.js
+text	x-user-defined	22	0022	textdecoder-mistakes.any.js
+text	x-user-defined	23	0023	textdecoder-mistakes.any.js
+text	x-user-defined	24	0024	textdecoder-mistakes.any.js
+text	x-user-defined	25	0025	textdecoder-mistakes.any.js
+text	x-user-defined	26	0026	textdecoder-mistakes.any.js
+text	x-user-defined	27	0027	textdecoder-mistakes.any.js
+text	x-user-defined	28	0028	textdecoder-mistakes.any.js
+text	x-user-defined	29	0029	textdecoder-mistakes.any.js
+text	x-user-defined	2a	002A	textdecoder-mistakes.any.js
+text	x-user-defined	2b	002B	textdecoder-mistakes.any.js
+text	x-user-defined	2c	002C	textdecoder-mistakes.any.js
+text	x-user-defined	2d	002D	textdecoder-mistakes.any.js
+text	x-user-defined	2e	002E	textdecoder-mistakes.any.js
+text	x-user-defined	2f	002F	textdecoder-mistakes.any.js
+text	x-user-defined	30	0030	textdecoder-mistakes.any.js
+text	x-user-defined	31	0031	textdecoder-mistakes.any.js
+text	x-user-defined	32	0032	textdecoder-mistakes.any.js
+text	x-user-defined	33	0033	textdecoder-mistakes.any.js
+text	x-user-defined	34	0034	textdecoder-mistakes.any.js
+text	x-user-defined	35	0035	textdecoder-mistakes.any.js
+text	x-user-defined	36	0036	textdecoder-mistakes.any.js
+text	x-user-defined	37	0037	textdecoder-mistakes.any.js
+text	x-user-defined	38	0038	textdecoder-mistakes.any.js
+text	x-user-defined	39	0039	textdecoder-mistakes.any.js
+text	x-user-defined	3a	003A	textdecoder-mistakes.any.js
+text	x-user-defined	3b	003B	textdecoder-mistakes.any.js
+text	x-user-defined	3c	003C	textdecoder-mistakes.any.js
+text	x-user-defined	3d	003D	textdecoder-mistakes.any.js
+text	x-user-defined	3e	003E	textdecoder-mistakes.any.js
+text	x-user-defined	3f	003F	textdecoder-mistakes.any.js
+text	x-user-defined	40	0040	textdecoder-mistakes.any.js
+text	x-user-defined	41	0041	textdecoder-mistakes.any.js
+text	x-user-defined	42	0042	textdecoder-mistakes.any.js
+text	x-user-defined	43	0043	textdecoder-mistakes.any.js
+text	x-user-defined	44	0044	textdecoder-mistakes.any.js
+text	x-user-defined	45	0045	textdecoder-mistakes.any.js
+text	x-user-defined	46	0046	textdecoder-mistakes.any.js
+text	x-user-defined	47	0047	textdecoder-mistakes.any.js
+text	x-user-defined	48	0048	textdecoder-mistakes.any.js
+text	x-user-defined	49	0049	textdecoder-mistakes.any.js
+text	x-user-defined	4a	004A	textdecoder-mistakes.any.js
+text	x-user-defined	4b	004B	textdecoder-mistakes.any.js
+text	x-user-defined	4c	004C	textdecoder-mistakes.any.js
+text	x-user-defined	4d	004D	textdecoder-mistakes.any.js
+text	x-user-defined	4e	004E	textdecoder-mistakes.any.js
+text	x-user-defined	4f	004F	textdecoder-mistakes.any.js
+text	x-user-defined	50	0050	textdecoder-mistakes.any.js
+text	x-user-defined	51	0051	textdecoder-mistakes.any.js
+text	x-user-defined	52	0052	textdecoder-mistakes.any.js
+text	x-user-defined	53	0053	textdecoder-mistakes.any.js
+text	x-user-defined	54	0054	textdecoder-mistakes.any.js
+text	x-user-defined	55	0055	textdecoder-mistakes.any.js
+text	x-user-defined	56	0056	textdecoder-mistakes.any.js
+text	x-user-defined	57	0057	textdecoder-mistakes.any.js
+text	x-user-defined	58	0058	textdecoder-mistakes.any.js
+text	x-user-defined	59	0059	textdecoder-mistakes.any.js
+text	x-user-defined	5a	005A	textdecoder-mistakes.any.js
+text	x-user-defined	5b	005B	textdecoder-mistakes.any.js
+text	x-user-defined	5c	005C	textdecoder-mistakes.any.js
+text	x-user-defined	5d	005D	textdecoder-mistakes.any.js
+text	x-user-defined	5e	005E	textdecoder-mistakes.any.js
+text	x-user-defined	5f	005F	textdecoder-mistakes.any.js
+text	x-user-defined	60	0060	textdecoder-mistakes.any.js
+text	x-user-defined	61	0061	textdecoder-mistakes.any.js
+text	x-user-defined	62	0062	textdecoder-mistakes.any.js
+text	x-user-defined	63	0063	textdecoder-mistakes.any.js
+text	x-user-defined	64	0064	textdecoder-mistakes.any.js
+text	x-user-defined	65	0065	textdecoder-mistakes.any.js
+text	x-user-defined	66	0066	textdecoder-mistakes.any.js
+text	x-user-defined	67	0067	textdecoder-mistakes.any.js
+text	x-user-defined	68	0068	textdecoder-mistakes.any.js
+text	x-user-defined	69	0069	textdecoder-mistakes.any.js
+text	x-user-defined	6a	006A	textdecoder-mistakes.any.js
+text	x-user-defined	6b	006B	textdecoder-mistakes.any.js
+text	x-user-defined	6c	006C	textdecoder-mistakes.any.js
+text	x-user-defined	6d	006D	textdecoder-mistakes.any.js
+text	x-user-defined	6e	006E	textdecoder-mistakes.any.js
+text	x-user-defined	6f	006F	textdecoder-mistakes.any.js
+text	x-user-defined	70	0070	textdecoder-mistakes.any.js
+text	x-user-defined	71	0071	textdecoder-mistakes.any.js
+text	x-user-defined	72	0072	textdecoder-mistakes.any.js
+text	x-user-defined	73	0073	textdecoder-mistakes.any.js
+text	x-user-defined	74	0074	textdecoder-mistakes.any.js
+text	x-user-defined	75	0075	textdecoder-mistakes.any.js
+text	x-user-defined	76	0076	textdecoder-mistakes.any.js
+text	x-user-defined	77	0077	textdecoder-mistakes.any.js
+text	x-user-defined	78	0078	textdecoder-mistakes.any.js
+text	x-user-defined	79	0079	textdecoder-mistakes.any.js
+text	x-user-defined	7a	007A	textdecoder-mistakes.any.js
+text	x-user-defined	7b	007B	textdecoder-mistakes.any.js
+text	x-user-defined	7c	007C	textdecoder-mistakes.any.js
+text	x-user-defined	7d	007D	textdecoder-mistakes.any.js
+text	x-user-defined	7e	007E	textdecoder-mistakes.any.js
+text	x-user-defined	7f	007F	textdecoder-mistakes.any.js
+text	x-user-defined	80	F780	textdecoder-mistakes.any.js
+text	x-user-defined	81	F781	textdecoder-mistakes.any.js
+text	x-user-defined	82	F782	textdecoder-mistakes.any.js
+text	x-user-defined	83	F783	textdecoder-mistakes.any.js
+text	x-user-defined	84	F784	textdecoder-mistakes.any.js
+text	x-user-defined	85	F785	textdecoder-mistakes.any.js
+text	x-user-defined	86	F786	textdecoder-mistakes.any.js
+text	x-user-defined	87	F787	textdecoder-mistakes.any.js
+text	x-user-defined	88	F788	textdecoder-mistakes.any.js
+text	x-user-defined	89	F789	textdecoder-mistakes.any.js
+text	x-user-defined	8a	F78A	textdecoder-mistakes.any.js
+text	x-user-defined	8b	F78B	textdecoder-mistakes.any.js
+text	x-user-defined	8c	F78C	textdecoder-mistakes.any.js
+text	x-user-defined	8d	F78D	textdecoder-mistakes.any.js
+text	x-user-defined	8e	F78E	textdecoder-mistakes.any.js
+text	x-user-defined	8f	F78F	textdecoder-mistakes.any.js
+text	x-user-defined	90	F790	textdecoder-mistakes.any.js
+text	x-user-defined	91	F791	textdecoder-mistakes.any.js
+text	x-user-defined	92	F792	textdecoder-mistakes.any.js
+text	x-user-defined	93	F793	textdecoder-mistakes.any.js
+text	x-user-defined	94	F794	textdecoder-mistakes.any.js
+text	x-user-defined	95	F795	textdecoder-mistakes.any.js
+text	x-user-defined	96	F796	textdecoder-mistakes.any.js
+text	x-user-defined	97	F797	textdecoder-mistakes.any.js
+text	x-user-defined	98	F798	textdecoder-mistakes.any.js
+text	x-user-defined	99	F799	textdecoder-mistakes.any.js
+text	x-user-defined	9a	F79A	textdecoder-mistakes.any.js
+text	x-user-defined	9b	F79B	textdecoder-mistakes.any.js
+text	x-user-defined	9c	F79C	textdecoder-mistakes.any.js
+text	x-user-defined	9d	F79D	textdecoder-mistakes.any.js
+text	x-user-defined	9e	F79E	textdecoder-mistakes.any.js
+text	x-user-defined	9f	F79F	textdecoder-mistakes.any.js
+text	x-user-defined	a0	F7A0	textdecoder-mistakes.any.js
+text	x-user-defined	a1	F7A1	textdecoder-mistakes.any.js
+text	x-user-defined	a2	F7A2	textdecoder-mistakes.any.js
+text	x-user-defined	a3	F7A3	textdecoder-mistakes.any.js
+text	x-user-defined	a4	F7A4	textdecoder-mistakes.any.js
+text	x-user-defined	a5	F7A5	textdecoder-mistakes.any.js
+text	x-user-defined	a6	F7A6	textdecoder-mistakes.any.js
+text	x-user-defined	a7	F7A7	textdecoder-mistakes.any.js
+text	x-user-defined	a8	F7A8	textdecoder-mistakes.any.js
+text	x-user-defined	a9	F7A9	textdecoder-mistakes.any.js
+text	x-user-defined	aa	F7AA	textdecoder-mistakes.any.js
+text	x-user-defined	ab	F7AB	textdecoder-mistakes.any.js
+text	x-user-defined	ac	F7AC	textdecoder-mistakes.any.js
+text	x-user-defined	ad	F7AD	textdecoder-mistakes.any.js
+text	x-user-defined	ae	F7AE	textdecoder-mistakes.any.js
+text	x-user-defined	af	F7AF	textdecoder-mistakes.any.js
+text	x-user-defined	b0	F7B0	textdecoder-mistakes.any.js
+text	x-user-defined	b1	F7B1	textdecoder-mistakes.any.js
+text	x-user-defined	b2	F7B2	textdecoder-mistakes.any.js
+text	x-user-defined	b3	F7B3	textdecoder-mistakes.any.js
+text	x-user-defined	b4	F7B4	textdecoder-mistakes.any.js
+text	x-user-defined	b5	F7B5	textdecoder-mistakes.any.js
+text	x-user-defined	b6	F7B6	textdecoder-mistakes.any.js
+text	x-user-defined	b7	F7B7	textdecoder-mistakes.any.js
+text	x-user-defined	b8	F7B8	textdecoder-mistakes.any.js
+text	x-user-defined	b9	F7B9	textdecoder-mistakes.any.js
+text	x-user-defined	ba	F7BA	textdecoder-mistakes.any.js
+text	x-user-defined	bb	F7BB	textdecoder-mistakes.any.js
+text	x-user-defined	bc	F7BC	textdecoder-mistakes.any.js
+text	x-user-defined	bd	F7BD	textdecoder-mistakes.any.js
+text	x-user-defined	be	F7BE	textdecoder-mistakes.any.js
+text	x-user-defined	bf	F7BF	textdecoder-mistakes.any.js
+text	x-user-defined	c0	F7C0	textdecoder-mistakes.any.js
+text	x-user-defined	c1	F7C1	textdecoder-mistakes.any.js
+text	x-user-defined	c2	F7C2	textdecoder-mistakes.any.js
+text	x-user-defined	c3	F7C3	textdecoder-mistakes.any.js
+text	x-user-defined	c4	F7C4	textdecoder-mistakes.any.js
+text	x-user-defined	c5	F7C5	textdecoder-mistakes.any.js
+text	x-user-defined	c6	F7C6	textdecoder-mistakes.any.js
+text	x-user-defined	c7	F7C7	textdecoder-mistakes.any.js
+text	x-user-defined	c8	F7C8	textdecoder-mistakes.any.js
+text	x-user-defined	c9	F7C9	textdecoder-mistakes.any.js
+text	x-user-defined	ca	F7CA	textdecoder-mistakes.any.js
+text	x-user-defined	cb	F7CB	textdecoder-mistakes.any.js
+text	x-user-defined	cc	F7CC	textdecoder-mistakes.any.js
+text	x-user-defined	cd	F7CD	textdecoder-mistakes.any.js
+text	x-user-defined	ce	F7CE	textdecoder-mistakes.any.js
+text	x-user-defined	cf	F7CF	textdecoder-mistakes.any.js
+text	x-user-defined	d0	F7D0	textdecoder-mistakes.any.js
+text	x-user-defined	d1	F7D1	textdecoder-mistakes.any.js
+text	x-user-defined	d2	F7D2	textdecoder-mistakes.any.js
+text	x-user-defined	d3	F7D3	textdecoder-mistakes.any.js
+text	x-user-defined	d4	F7D4	textdecoder-mistakes.any.js
+text	x-user-defined	d5	F7D5	textdecoder-mistakes.any.js
+text	x-user-defined	d6	F7D6	textdecoder-mistakes.any.js
+text	x-user-defined	d7	F7D7	textdecoder-mistakes.any.js
+text	x-user-defined	d8	F7D8	textdecoder-mistakes.any.js
+text	x-user-defined	d9	F7D9	textdecoder-mistakes.any.js
+text	x-user-defined	da	F7DA	textdecoder-mistakes.any.js
+text	x-user-defined	db	F7DB	textdecoder-mistakes.any.js
+text	x-user-defined	dc	F7DC	textdecoder-mistakes.any.js
+text	x-user-defined	dd	F7DD	textdecoder-mistakes.any.js
+text	x-user-defined	de	F7DE	textdecoder-mistakes.any.js
+text	x-user-defined	df	F7DF	textdecoder-mistakes.any.js
+text	x-user-defined	e0	F7E0	textdecoder-mistakes.any.js
+text	x-user-defined	e1	F7E1	textdecoder-mistakes.any.js
+text	x-user-defined	e2	F7E2	textdecoder-mistakes.any.js
+text	x-user-defined	e3	F7E3	textdecoder-mistakes.any.js
+text	x-user-defined	e4	F7E4	textdecoder-mistakes.any.js
+text	x-user-defined	e5	F7E5	textdecoder-mistakes.any.js
+text	x-user-defined	e6	F7E6	textdecoder-mistakes.any.js
+text	x-user-defined	e7	F7E7	textdecoder-mistakes.any.js
+text	x-user-defined	e8	F7E8	textdecoder-mistakes.any.js
+text	x-user-defined	e9	F7E9	textdecoder-mistakes.any.js
+text	x-user-defined	ea	F7EA	textdecoder-mistakes.any.js
+text	x-user-defined	eb	F7EB	textdecoder-mistakes.any.js
+text	x-user-defined	ec	F7EC	textdecoder-mistakes.any.js
+text	x-user-defined	ed	F7ED	textdecoder-mistakes.any.js
+text	x-user-defined	ee	F7EE	textdecoder-mistakes.any.js
+text	x-user-defined	ef	F7EF	textdecoder-mistakes.any.js
+text	x-user-defined	f0	F7F0	textdecoder-mistakes.any.js
+text	x-user-defined	f1	F7F1	textdecoder-mistakes.any.js
+text	x-user-defined	f2	F7F2	textdecoder-mistakes.any.js
+text	x-user-defined	f3	F7F3	textdecoder-mistakes.any.js
+text	x-user-defined	f4	F7F4	textdecoder-mistakes.any.js
+text	x-user-defined	f5	F7F5	textdecoder-mistakes.any.js
+text	x-user-defined	f6	F7F6	textdecoder-mistakes.any.js
+text	x-user-defined	f7	F7F7	textdecoder-mistakes.any.js
+text	x-user-defined	f8	F7F8	textdecoder-mistakes.any.js
+text	x-user-defined	f9	F7F9	textdecoder-mistakes.any.js
+text	x-user-defined	fa	F7FA	textdecoder-mistakes.any.js
+text	x-user-defined	fb	F7FB	textdecoder-mistakes.any.js
+text	x-user-defined	fc	F7FC	textdecoder-mistakes.any.js
+text	x-user-defined	fd	F7FD	textdecoder-mistakes.any.js
+text	x-user-defined	fe	F7FE	textdecoder-mistakes.any.js
+text	x-user-defined	ff	F7FF	textdecoder-mistakes.any.js
+text	big5	80	FFFD	textdecoder-mistakes.any.js
+error	big5	80		textdecoder-mistakes.any.js
+text	koi8-u	ae	045E	textdecoder-mistakes.any.js
+text	koi8-u	be	040E	textdecoder-mistakes.any.js
+text	windows-874	81	0081	textdecoder-mistakes.any.js
+text	windows-874	db	FFFD	textdecoder-mistakes.any.js
+error	windows-874	db		textdecoder-mistakes.any.js
+text	windows-874	dc	FFFD	textdecoder-mistakes.any.js
+error	windows-874	dc		textdecoder-mistakes.any.js
+text	windows-874	dd	FFFD	textdecoder-mistakes.any.js
+error	windows-874	dd		textdecoder-mistakes.any.js
+text	windows-874	de	FFFD	textdecoder-mistakes.any.js
+error	windows-874	de		textdecoder-mistakes.any.js
+text	windows-874	fc	FFFD	textdecoder-mistakes.any.js
+error	windows-874	fc		textdecoder-mistakes.any.js
+text	windows-874	fd	FFFD	textdecoder-mistakes.any.js
+error	windows-874	fd		textdecoder-mistakes.any.js
+text	windows-874	fe	FFFD	textdecoder-mistakes.any.js
+error	windows-874	fe		textdecoder-mistakes.any.js
+text	windows-874	ff	FFFD	textdecoder-mistakes.any.js
+error	windows-874	ff		textdecoder-mistakes.any.js
+text	windows-1253	81	0081	textdecoder-mistakes.any.js
+text	windows-1253	88	0088	textdecoder-mistakes.any.js
+text	windows-1253	9f	009F	textdecoder-mistakes.any.js
+text	windows-1253	aa	FFFD	textdecoder-mistakes.any.js
+error	windows-1253	aa		textdecoder-mistakes.any.js
+text	windows-1255	81	0081	textdecoder-mistakes.any.js
+text	windows-1255	8a	008A	textdecoder-mistakes.any.js
+text	windows-1255	9f	009F	textdecoder-mistakes.any.js
+text	windows-1255	ca	05BA	textdecoder-mistakes.any.js
+text	macintosh	bd	03A9	textdecoder-mistakes.any.js
+text	macintosh	db	20AC	textdecoder-mistakes.any.js
+text	macintosh	f0	F8FF	textdecoder-mistakes.any.js
+text	windows-1250	81	0081	textdecoder-mistakes.any.js
+text	windows-1250	83	0083	textdecoder-mistakes.any.js
+text	windows-1250	88	0088	textdecoder-mistakes.any.js
+text	windows-1250	90	0090	textdecoder-mistakes.any.js
+text	windows-1250	98	0098	textdecoder-mistakes.any.js
+text	windows-1251	98	0098	textdecoder-mistakes.any.js
+text	windows-1254	81	0081	textdecoder-mistakes.any.js
+text	windows-1254	8c	0152	textdecoder-mistakes.any.js
+text	windows-1254	8d	008D	textdecoder-mistakes.any.js
+text	windows-1254	90	0090	textdecoder-mistakes.any.js
+text	windows-1254	9d	009D	textdecoder-mistakes.any.js
+text	windows-1254	9e	009E	textdecoder-mistakes.any.js
+text	windows-1254	de	015E	textdecoder-mistakes.any.js
+text	windows-1257	81	0081	textdecoder-mistakes.any.js
+text	windows-1257	83	0083	textdecoder-mistakes.any.js
+text	windows-1257	8a	008A	textdecoder-mistakes.any.js
+text	windows-1257	91	2018	textdecoder-mistakes.any.js
+text	windows-1257	9f	009F	textdecoder-mistakes.any.js
+text	windows-1257	d0	0160	textdecoder-mistakes.any.js
+text	windows-1257	ff	02D9	textdecoder-mistakes.any.js
+text	windows-1258	81	0081	textdecoder-mistakes.any.js
+text	windows-1258	8a	008A	textdecoder-mistakes.any.js
+text	windows-1258	8d	008D	textdecoder-mistakes.any.js
+text	windows-1258	9e	009E	textdecoder-mistakes.any.js
+text	windows-1258	9f	0178	textdecoder-mistakes.any.js
+text	windows-1258	d0	0110	textdecoder-mistakes.any.js
+text	windows-1258	ff	00FF	textdecoder-mistakes.any.js
+text	iso-8859-8-i	a0	00A0	textdecoder-mistakes.any.js
+text	iso-8859-8-i	a1	FFFD	textdecoder-mistakes.any.js
+error	iso-8859-8-i	a1		textdecoder-mistakes.any.js
+text	iso-8859-8-i	a2	00A2	textdecoder-mistakes.any.js
+text	iso-8859-8-i	de	FFFD	textdecoder-mistakes.any.js
+error	iso-8859-8-i	de		textdecoder-mistakes.any.js
+text	iso-8859-8-i	df	2017	textdecoder-mistakes.any.js
+text	iso-8859-8-i	fe	200F	textdecoder-mistakes.any.js
+text	iso-8859-8-i	ff	FFFD	textdecoder-mistakes.any.js
+error	iso-8859-8-i	ff		textdecoder-mistakes.any.js
+text	iso-8859-16	80	0080	textdecoder-mistakes.any.js
+text	iso-8859-16	a0	00A0	textdecoder-mistakes.any.js
+text	iso-8859-16	a1	0104	textdecoder-mistakes.any.js
+text	iso-8859-16	fc	00FC	textdecoder-mistakes.any.js
+text	iso-8859-16	fd	0119	textdecoder-mistakes.any.js
+text	iso-8859-16	fe	021B	textdecoder-mistakes.any.js
+text	iso-8859-16	ff	00FF	textdecoder-mistakes.any.js
+text	x-mac-cyrillic	80	0410	textdecoder-mistakes.any.js
+text	x-mac-cyrillic	d6	00F7	textdecoder-mistakes.any.js
+text	x-mac-cyrillic	fe	044E	textdecoder-mistakes.any.js
+text	x-mac-cyrillic	ff	20AC	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b284a5c1b2842	00A5	textdecoder-mistakes.any.js
+error	iso-2022-jp	1b284a5c1b28421b284a5c1b2842		textdecoder-mistakes.any.js
+text	iso-2022-jp	1b284a5c1b28421b284a5c1b2842	00A5 FFFD 00A5	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b244230301b2842	65ED	textdecoder-mistakes.any.js
+error	iso-2022-jp	1b244230301b28421b244230301b2842		textdecoder-mistakes.any.js
+text	iso-2022-jp	1b244230301b28421b244230301b2842	65ED FFFD 65ED	textdecoder-mistakes.any.js
+text	gb18030	8431a436	FFFC	textdecoder-mistakes.any.js
+text	gb18030	8431a437	FFFD	textdecoder-mistakes.any.js
+text	gb18030	8431a438	FFFE	textdecoder-mistakes.any.js
+text	gb18030	8431a439	FFFF	textdecoder-mistakes.any.js
+text	gb18030	8431a530	FFFD	textdecoder-mistakes.any.js
+error	gb18030	8431a530		textdecoder-mistakes.any.js
+text	gb18030	8f39fe39	FFFD	textdecoder-mistakes.any.js
+error	gb18030	8f39fe39		textdecoder-mistakes.any.js
+text	gb18030	90308130	10000	textdecoder-mistakes.any.js
+text	gb18030	90308131	10001	textdecoder-mistakes.any.js
+text	gb18030	e3329a35	10FFFF	textdecoder-mistakes.any.js
+text	gb18030	e3329a36	FFFD	textdecoder-mistakes.any.js
+error	gb18030	e3329a36		textdecoder-mistakes.any.js
+text	gb18030	e3329a37	FFFD	textdecoder-mistakes.any.js
+error	gb18030	e3329a37		textdecoder-mistakes.any.js
+text	gb18030	fe39fe39	FFFD	textdecoder-mistakes.any.js
+error	gb18030	fe39fe39		textdecoder-mistakes.any.js
+text	gb18030	ff39fe39	FFFD 0039 FFFD	textdecoder-mistakes.any.js
+error	gb18030	ff39fe39		textdecoder-mistakes.any.js
+text	gb18030	fe40fe39	FA0C FFFD	textdecoder-mistakes.any.js
+error	gb18030	fe40fe39		textdecoder-mistakes.any.js
+text	gb18030	fe39ff39	FFFD 0039 FFFD 0039	textdecoder-mistakes.any.js
+error	gb18030	fe39ff39		textdecoder-mistakes.any.js
+text	gb18030	fe39fe40	FFFD 0039 FA0C	textdecoder-mistakes.any.js
+error	gb18030	fe39fe40		textdecoder-mistakes.any.js
+text	gb18030	a8bb	0251	textdecoder-mistakes.any.js
+text	gb18030	a8bc	1E3F	textdecoder-mistakes.any.js
+text	gb18030	a8bd	0144	textdecoder-mistakes.any.js
+text	gb18030	8135f436	1E3E	textdecoder-mistakes.any.js
+text	gb18030	8135f437	E7C7	textdecoder-mistakes.any.js
+text	gb18030	8135f438	1E40	textdecoder-mistakes.any.js
+text	gb18030	a6d9	FE10	textdecoder-mistakes.any.js
+text	gb18030	a6ed	FE18	textdecoder-mistakes.any.js
+text	gb18030	a6f3	FE19	textdecoder-mistakes.any.js
+text	gb18030	fe59	9FB4	textdecoder-mistakes.any.js
+text	gb18030	fea0	9FBB	textdecoder-mistakes.any.js
+text	gbk	8431a436	FFFC	textdecoder-mistakes.any.js
+text	gbk	8431a437	FFFD	textdecoder-mistakes.any.js
+text	gbk	8431a438	FFFE	textdecoder-mistakes.any.js
+text	gbk	8431a439	FFFF	textdecoder-mistakes.any.js
+text	gbk	8431a530	FFFD	textdecoder-mistakes.any.js
+error	gbk	8431a530		textdecoder-mistakes.any.js
+text	gbk	8f39fe39	FFFD	textdecoder-mistakes.any.js
+error	gbk	8f39fe39		textdecoder-mistakes.any.js
+text	gbk	90308130	10000	textdecoder-mistakes.any.js
+text	gbk	90308131	10001	textdecoder-mistakes.any.js
+text	gbk	e3329a35	10FFFF	textdecoder-mistakes.any.js
+text	gbk	e3329a36	FFFD	textdecoder-mistakes.any.js
+error	gbk	e3329a36		textdecoder-mistakes.any.js
+text	gbk	e3329a37	FFFD	textdecoder-mistakes.any.js
+error	gbk	e3329a37		textdecoder-mistakes.any.js
+text	gbk	fe39fe39	FFFD	textdecoder-mistakes.any.js
+error	gbk	fe39fe39		textdecoder-mistakes.any.js
+text	gbk	ff39fe39	FFFD 0039 FFFD	textdecoder-mistakes.any.js
+error	gbk	ff39fe39		textdecoder-mistakes.any.js
+text	gbk	fe40fe39	FA0C FFFD	textdecoder-mistakes.any.js
+error	gbk	fe40fe39		textdecoder-mistakes.any.js
+text	gbk	fe39ff39	FFFD 0039 FFFD 0039	textdecoder-mistakes.any.js
+error	gbk	fe39ff39		textdecoder-mistakes.any.js
+text	gbk	fe39fe40	FFFD 0039 FA0C	textdecoder-mistakes.any.js
+error	gbk	fe39fe40		textdecoder-mistakes.any.js
+text	gbk	a8bb	0251	textdecoder-mistakes.any.js
+text	gbk	a8bc	1E3F	textdecoder-mistakes.any.js
+text	gbk	a8bd	0144	textdecoder-mistakes.any.js
+text	gbk	8135f436	1E3E	textdecoder-mistakes.any.js
+text	gbk	8135f437	E7C7	textdecoder-mistakes.any.js
+text	gbk	8135f438	1E40	textdecoder-mistakes.any.js
+text	gbk	a6d9	FE10	textdecoder-mistakes.any.js
+text	gbk	a6ed	FE18	textdecoder-mistakes.any.js
+text	gbk	a6f3	FE19	textdecoder-mistakes.any.js
+text	gbk	fe59	9FB4	textdecoder-mistakes.any.js
+text	gbk	fea0	9FBB	textdecoder-mistakes.any.js
+text	big5	8140	FFFD 0040	textdecoder-mistakes.any.js
+text	big5	835c	FFFD 005C	textdecoder-mistakes.any.js
+text	big5	878740	FFFD 0040	textdecoder-mistakes.any.js
+text	big5	8181	FFFD	textdecoder-mistakes.any.js
+error	big5	8140		textdecoder-mistakes.any.js
+error	big5	835c		textdecoder-mistakes.any.js
+error	big5	878740		textdecoder-mistakes.any.js
+error	big5	8181		textdecoder-mistakes.any.js
+text	iso-2022-jp	1b24	FFFD 0024	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b24401b24	FFFD FFFD	textdecoder-mistakes.any.js
+error	iso-2022-jp	1b24		textdecoder-mistakes.any.js
+error	iso-2022-jp	1b24401b24		textdecoder-mistakes.any.js
+text	gb18030	a0302b	FFFD 0030 002B	textdecoder-mistakes.any.js
+text	gb18030	8131	FFFD	textdecoder-mistakes.any.js
+error	gb18030	a0302b		textdecoder-mistakes.any.js
+error	gb18030	8131		textdecoder-mistakes.any.js
+text	euc-jp	80	FFFD	textdecoder-mistakes.any.js
+text	euc-jp	8d8d	FFFD FFFD	textdecoder-mistakes.any.js
+text	euc-jp	8e8e	FFFD	textdecoder-mistakes.any.js
+error	euc-jp	80		textdecoder-mistakes.any.js
+error	euc-jp	8d8d		textdecoder-mistakes.any.js
+error	euc-jp	8e8e		textdecoder-mistakes.any.js
+text	euc-kr	80	FFFD	textdecoder-mistakes.any.js
+text	euc-kr	adad	FFFD	textdecoder-mistakes.any.js
+text	euc-kr	41c741	0041 FFFD 0041	textdecoder-mistakes.any.js
+error	euc-kr	80		textdecoder-mistakes.any.js
+error	euc-kr	adad		textdecoder-mistakes.any.js
+error	euc-kr	41c741		textdecoder-mistakes.any.js
+text	shift_jis	8585	FFFD	textdecoder-mistakes.any.js
+error	shift_jis	8585		textdecoder-mistakes.any.js
+text	gbk	a0302b	FFFD 0030 002B	textdecoder-mistakes.any.js
+text	gbk	8131	FFFD	textdecoder-mistakes.any.js
+error	gbk	a0302b		textdecoder-mistakes.any.js
+error	gbk	8131		textdecoder-mistakes.any.js
+text	euc-jp	8fa220a1a1	FFFD 0020 3000	textdecoder-mistakes.any.js
+text	euc-jp	8fa2a0a1a1	FFFD 3000	textdecoder-mistakes.any.js
+text	euc-jp	8fa2ffb0a1	FFFD 4E9C	textdecoder-mistakes.any.js
+text	euc-jp	8fa2afa1a1	02D8 3000	textdecoder-mistakes.any.js
+text	iso-2022-jp	40	0040	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b	FFFD	textdecoder-mistakes.any.js
+text	iso-2022-jp	2a	002A	textdecoder-mistakes.any.js
+text	iso-2022-jp	42	0042	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b28	FFFD 0028	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b2849		textdecoder-mistakes.any.js
+error	iso-2022-jp	1b		textdecoder-mistakes.any.js
+error	iso-2022-jp	1b28		textdecoder-mistakes.any.js
+text	gb18030	40	0040	textdecoder-mistakes.any.js
+text	gb18030	fe	FFFD	textdecoder-mistakes.any.js
+text	gb18030	2a	002A	textdecoder-mistakes.any.js
+text	gb18030	fe39	FFFD	textdecoder-mistakes.any.js
+text	gb18030	fe39fe	FFFD	textdecoder-mistakes.any.js
+text	gb18030	ff	FFFD	textdecoder-mistakes.any.js
+text	gb18030	feff	FFFD	textdecoder-mistakes.any.js
+text	gb18030	fe39ff	FFFD 0039 FFFD	textdecoder-mistakes.any.js
+text	gb18030	81	FFFD	textdecoder-mistakes.any.js
+text	gb18030	813a	FFFD 003A	textdecoder-mistakes.any.js
+text	gb18030	813a81	FFFD 003A FFFD	textdecoder-mistakes.any.js
+error	gb18030	fe		textdecoder-mistakes.any.js
+error	gb18030	fe39		textdecoder-mistakes.any.js
+error	gb18030	fe39fe		textdecoder-mistakes.any.js
+error	gb18030	ff		textdecoder-mistakes.any.js
+error	gb18030	feff		textdecoder-mistakes.any.js
+error	gb18030	fe39ff		textdecoder-mistakes.any.js
+error	gb18030	81		textdecoder-mistakes.any.js
+error	gb18030	813a		textdecoder-mistakes.any.js
+error	gb18030	813a81		textdecoder-mistakes.any.js
+text	big5	40	0040	textdecoder-mistakes.any.js
+text	big5	873a	FFFD 003A	textdecoder-mistakes.any.js
+text	big5	2a	002A	textdecoder-mistakes.any.js
+text	big5	873a87	FFFD 003A FFFD	textdecoder-mistakes.any.js
+error	big5	873a		textdecoder-mistakes.any.js
+error	big5	873a87		textdecoder-mistakes.any.js
+text	shift_jis	40	0040	textdecoder-mistakes.any.js
+text	shift_jis	813a	FFFD 003A	textdecoder-mistakes.any.js
+text	shift_jis	2a	002A	textdecoder-mistakes.any.js
+text	shift_jis	813a81	FFFD 003A FFFD	textdecoder-mistakes.any.js
+error	shift_jis	813a		textdecoder-mistakes.any.js
+error	shift_jis	813a81		textdecoder-mistakes.any.js
+text	euc-kr	40	0040	textdecoder-mistakes.any.js
+text	euc-kr	813a	FFFD 003A	textdecoder-mistakes.any.js
+text	euc-kr	2a	002A	textdecoder-mistakes.any.js
+text	euc-kr	813a81	FFFD 003A FFFD	textdecoder-mistakes.any.js
+error	euc-kr	813a		textdecoder-mistakes.any.js
+error	euc-kr	813a81		textdecoder-mistakes.any.js
+text	gbk	40	0040	textdecoder-mistakes.any.js
+text	gbk	fe	FFFD	textdecoder-mistakes.any.js
+text	gbk	2a	002A	textdecoder-mistakes.any.js
+text	gbk	fe39	FFFD	textdecoder-mistakes.any.js
+text	gbk	fe39fe	FFFD	textdecoder-mistakes.any.js
+text	gbk	ff	FFFD	textdecoder-mistakes.any.js
+text	gbk	feff	FFFD	textdecoder-mistakes.any.js
+text	gbk	fe39ff	FFFD 0039 FFFD	textdecoder-mistakes.any.js
+text	gbk	81	FFFD	textdecoder-mistakes.any.js
+text	gbk	813a	FFFD 003A	textdecoder-mistakes.any.js
+text	gbk	813a81	FFFD 003A FFFD	textdecoder-mistakes.any.js
+error	gbk	fe		textdecoder-mistakes.any.js
+error	gbk	fe39		textdecoder-mistakes.any.js
+error	gbk	fe39fe		textdecoder-mistakes.any.js
+error	gbk	ff		textdecoder-mistakes.any.js
+error	gbk	feff		textdecoder-mistakes.any.js
+error	gbk	fe39ff		textdecoder-mistakes.any.js
+error	gbk	81		textdecoder-mistakes.any.js
+error	gbk	813a		textdecoder-mistakes.any.js
+error	gbk	813a81		textdecoder-mistakes.any.js
+text	euc-jp	a1a1	3000	textdecoder-mistakes.any.js
+text	euc-jp	8fa1	FFFD	textdecoder-mistakes.any.js
+error	euc-jp	8fa1		textdecoder-mistakes.any.js
+error	utf-8	ff		textdecoder-mistakes.any.js
+text	utf-8	efbbbf		textdecoder-mistakes.any.js
+text	utf-8	efbbbf40	0040	textdecoder-mistakes.any.js
+text	utf-8	efbbbfefbbbf	FEFF	textdecoder-mistakes.any.js
+error	utf-16le	ff		textdecoder-mistakes.any.js
+text	utf-16le	fffe		textdecoder-mistakes.any.js
+text	utf-16le	fffe4000	0040	textdecoder-mistakes.any.js
+text	utf-16le	fffefffe	FEFF	textdecoder-mistakes.any.js
+error	utf-16be	ff		textdecoder-mistakes.any.js
+text	utf-16be	feff		textdecoder-mistakes.any.js
+text	utf-16be	feff0040	0040	textdecoder-mistakes.any.js
+text	utf-16be	fefffeff	FEFF	textdecoder-mistakes.any.js
+text	utf-8	f0c3802a2a	FFFD 00C0 002A 002A	textdecoder-mistakes.any.js
+text	gbk	8182	4E97	textdecoder-mistakes.any.js
+text	gb18030	8182	4E97	textdecoder-mistakes.any.js
+text	big5	fe40	9442	textdecoder-mistakes.any.js
+text	shift_jis	8187	221E	textdecoder-mistakes.any.js
+text	euc-kr	8141	AC02	textdecoder-mistakes.any.js
+text	euc-jp	b0b0	65ED	textdecoder-mistakes.any.js
+text	iso-2022-jp	2a1b	002A FFFD	textdecoder-mistakes.any.js
+text	utf-16le			textdecoder-mistakes.any.js
+text	utf-16be			textdecoder-mistakes.any.js
+text	iso-2022-jp	7e	007E	textdecoder-mistakes.any.js
+text	euc-jp	5c	005C	textdecoder-mistakes.any.js
+text	euc-jp	7e	007E	textdecoder-mistakes.any.js
+text	euc-jp	a1dd	FF0D	textdecoder-mistakes.any.js
+text	shift_jis	5c	005C	textdecoder-mistakes.any.js
+text	shift_jis	7e	007E	textdecoder-mistakes.any.js
+text	shift_jis	817c	FF0D	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b284a7e1b2842	203E	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b2442215d1b2842	FF0D	textdecoder-mistakes.any.js
+text	iso-2022-jp	1b24	FFFD 0024	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b2450	FFFD 0024 0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b284250	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b28421b284250	FFFD 0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b284250	0050 0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	5c5d7e	005C 005D 007E	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	0d0e0f10	000D FFFD FFFD 0010	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b284a5c5d7e	00A5 005D 203E	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b284a0d0e0f10	000D FFFD FFFD 0010	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b284a1b1b284950	FFFD FF90	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b284950	FF90	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b28491b24405050	FFFD 4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b28491b50	FFFD FF90	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b28491b2450	FFFD FF64 FF90	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b2849501b284950	FF90 FF90	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b28490d0e0f10	FFFD FFFD FFFD FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24405050	4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24425050	4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24421b5050	FFFD 4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24401b2440	FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24401b24405050	FFFD 4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24401b24425050	FFFD 4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24401b245050	FFFD 3070 FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b2440501b24405050	FFFD 4F69	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24402050	FFFD FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	1b24405020	FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b	0050 FFFD	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b24	0050 FFFD 0024	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b50	0050 FFFD 0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b2842	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b284a	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b2849	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b2440	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	501b2442	0050	iso-2022-jp-decoder.any.js
+text	iso-2022-jp	21	0021	iso-2022-jp-decoder.any.js
+text	gb18030	73	0073	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	73	0073	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	80	20AC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	80	20AC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	ff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	ff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8128	FFFD 0028	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8128	FFFD 0028	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8140	4E02	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8140	4E02	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	817e	4E8A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	817e	4E8A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	817f	FFFD 007F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	817f	FFFD 007F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8180	4E90	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8180	4E90	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81fe	4FA2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81fe	4FA2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81ff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81ff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe40	FA0C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe40	FA0C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fefe	E4C5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fefe	E4C5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	feff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	feff	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130fe	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130fe	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130ff	FFFD 0030 FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130ff	FFFD 0030 FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130fe29	FFFD 0030 FFFD 0029	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130fe29	FFFD 0030 FFFD 0029	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe39fe39	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe39fe39	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8135f436	1E3E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8135f436	1E3E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8135f437	E7C7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8135f437	E7C7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8135f438	1E40	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8135f438	1E40	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8431a439	FFFF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8431a439	FFFF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8431a530	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8431a530	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8f39fe39	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8f39fe39	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	90308130	10000	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	90308130	10000	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	e3329a35	10FFFF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	e3329a35	10FFFF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	e3329a36	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	e3329a36	FFFD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336c830	E7C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336c830	E7C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a1ad	2026	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a1ad	2026	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a1ab	FF5E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a1ab	FF5E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a3a0	3000	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a3a0	3000	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6d9	FE10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6d9	FE10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6da	FE12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6da	FE12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6db	FE11	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6db	FE11	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6dc	FE13	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6dc	FE13	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6dd	FE14	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6dd	FE14	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6de	FE15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6de	FE15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6df	FE16	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6df	FE16	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6ec	FE17	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6ec	FE17	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6ed	FE18	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6ed	FE18	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	a6f3	FE19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	a6f3	FE19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe59	9FB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe59	9FB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe61	9FB5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe61	9FB5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe66	9FB6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe66	9FB6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe67	9FB7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe67	9FB7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe6d	9FB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe6d	9FB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe7e	9FB9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe7e	9FB9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fe90	9FBA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fe90	9FBA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	fea0	9FBB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	fea0	9FBB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359037	9FB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359037	9FB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359038	9FB5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359038	9FB5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359039	9FB6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359039	9FB6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359130	9FB7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359130	9FB7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359131	9FB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359131	9FB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359132	9FB9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359132	9FB9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359133	9FBA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359133	9FBA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82359134	9FBB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82359134	9FBB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318236	FE10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318236	FE10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318237	FE11	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318237	FE11	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318238	FE12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318238	FE12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318239	FE13	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318239	FE13	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318330	FE14	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318330	FE14	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318331	FE15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318331	FE15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318332	FE16	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318332	FE16	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318333	FE17	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318333	FE17	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318334	FE18	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318334	FE18	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318335	FE19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318335	FE19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308130	0080	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308130	0080	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308436	00A5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308436	00A5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308438	00A9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308438	00A9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308535	00B2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308535	00B2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308630	00B8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308630	00B8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308931	00D8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308931	00D8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308939	00E2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308939	00E2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308a35	00EB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308a35	00EB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308a36	00EE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308a36	00EE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308b30	00F4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308b30	00F4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308b33	00F8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308b33	00F8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308b34	00FB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308b34	00FB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308b35	00FD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308b35	00FD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308b39	0102	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308b39	0102	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308d36	0114	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308d36	0114	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308e33	011C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308e33	011C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81308f38	012C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81308f38	012C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309232	0145	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309232	0145	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309235	0149	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309235	0149	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309239	014E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309239	014E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309538	016C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309538	016C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309f36	01CF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309f36	01CF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309f37	01D1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309f37	01D1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309f38	01D3	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309f38	01D3	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81309f39	01D5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81309f39	01D5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130a030	01D7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130a030	01D7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130a031	01D9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130a031	01D9	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130a032	01DB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130a032	01DB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130a033	01DD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130a033	01DD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130a331	01FA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130a331	01FA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130ab38	0252	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130ab38	0252	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130ad33	0262	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130ad33	0262	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130b734	02C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130b734	02C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130b735	02CC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130b735	02CC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130b838	02DA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130b838	02DA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130cb31	03A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130cb31	03A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130cb32	03AA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130cb32	03AA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130cb39	03C2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130cb39	03C2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130cc30	03CA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130cc30	03CA	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130d135	0402	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130d135	0402	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130d239	0450	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130d239	0450	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8130d330	0452	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8130d330	0452	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a532	2011	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a532	2011	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a534	2017	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a534	2017	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a535	201A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a535	201A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a537	201E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a537	201E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a634	2027	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a634	2027	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a733	2031	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a733	2031	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a734	2034	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a734	2034	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a735	2036	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a735	2036	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136a830	203C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136a830	203C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136b332	20AD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136b332	20AD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136bb38	2104	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136bb38	2104	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136bb39	2106	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136bb39	2106	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136bc32	210A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136bc32	210A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136bd34	2117	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136bd34	2117	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136be34	2122	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136be34	2122	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136c436	216C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136c436	216C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136c530	217A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136c530	217A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136c732	2194	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136c732	2194	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136c734	219A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136c734	219A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d234	2209	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d234	2209	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d330	2210	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d330	2210	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d331	2212	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d331	2212	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d334	2216	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d334	2216	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d338	221B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d338	221B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d430	2221	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d430	2221	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d432	2224	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d432	2224	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d433	2226	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d433	2226	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d434	222C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d434	222C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d436	222F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d436	222F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d531	2238	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d531	2238	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d536	223E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d536	223E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d636	2249	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d636	2249	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d639	224D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d639	224D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d734	2253	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d734	2253	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d837	2262	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d837	2262	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d839	2268	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d839	2268	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136d935	2270	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136d935	2270	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136dd32	2296	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136dd32	2296	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136dd35	229A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136dd35	229A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136de36	22A6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136de36	22A6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136e131	22C0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136e131	22C0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8136e933	2313	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8136e933	2313	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81378c36	246A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81378c36	246A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81378d36	249C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81378d36	249C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379736	254C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379736	254C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379830	2574	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379830	2574	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379933	2590	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379933	2590	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379936	2596	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379936	2596	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379a36	25A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379a36	25A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379c32	25B4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379c32	25B4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379d30	25BE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379d30	25BE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379d38	25C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379d38	25C8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379e31	25CC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379e31	25CC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81379e33	25D0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81379e33	25D0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8137a031	25E6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8137a031	25E6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8137a332	2607	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8137a332	2607	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8137a334	260A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8137a334	260A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8137a838	2641	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8137a838	2641	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8137a839	2643	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8137a839	2643	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8138fd39	2E82	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8138fd39	2E82	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8138fe31	2E85	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8138fe31	2E85	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8138fe34	2E89	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8138fe34	2E89	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8138fe36	2E8D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8138fe36	2E8D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398136	2E98	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398136	2E98	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398331	2EA8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398331	2EA8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398333	2EAB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398333	2EAB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398336	2EAF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398336	2EAF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398430	2EB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398430	2EB4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398432	2EB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398432	2EB8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398435	2EBC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398435	2EBC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	81398539	2ECB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	81398539	2ECB	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a332	2FFC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a332	2FFC	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a336	3004	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a336	3004	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a337	3018	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a337	3018	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a432	301F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a432	301F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a434	302A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a434	302A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a634	303F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a634	303F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a636	3094	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a636	3094	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a733	309F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a733	309F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a735	30F7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a735	30F7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a830	30FF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a830	30FF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139a836	312A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139a836	312A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139c132	322A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139c132	322A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139c139	3232	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139c139	3232	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139cd32	32A4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139cd32	32A4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139e436	3390	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139e436	3390	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139e538	339F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139e538	339F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139e630	33A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139e630	33A2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139e934	33C5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139e934	33C5	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139ea33	33CF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139ea33	33CF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139ea35	33D3	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139ea35	33D3	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139ea37	33D6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139ea37	33D6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139f630	3448	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139f630	3448	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8139fa33	3474	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8139fa33	3474	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82309a31	359F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82309a31	359F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8230a532	360F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8230a532	360F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8230a633	361B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8230a633	361B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8230f238	3919	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8230f238	3919	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8230fb33	396F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8230fb33	396F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82318639	39D1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82318639	39D1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82318833	39E0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82318833	39E0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82319730	3A74	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82319730	3A74	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8231ac38	3B4F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8231ac38	3B4F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8231c935	3C6F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8231c935	3C6F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8231d438	3CE1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8231d438	3CE1	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8232af33	4057	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8232af33	4057	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8232c937	4160	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8232c937	4160	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8232f838	4338	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8232f838	4338	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82338634	43AD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82338634	43AD	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82338638	43B2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82338638	43B2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82338b31	43DE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82338b31	43DE	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233a339	44D7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233a339	44D7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233c932	464D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233c932	464D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233cb32	4662	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233cb32	4662	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233de35	4724	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233de35	4724	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233df30	472A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233df30	472A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233e732	477D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233e732	477D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8233e838	478E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8233e838	478E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349639	4948	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349639	4948	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349b39	497B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349b39	497B	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349c31	497E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349c31	497E	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349c35	4984	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349c35	4984	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349c36	4987	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349c36	4987	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349e36	499C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349e36	499C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82349e39	49A0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82349e39	49A0	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8234a131	49B8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8234a131	49B8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8234e734	4C78	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8234e734	4C78	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8234eb33	4CA4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8234eb33	4CA4	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8234f634	4D1A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8234f634	4D1A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82358732	4DAF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82358732	4DAF	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	82358f33	9FA6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	82358f33	9FA6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336c739	E76C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336c739	E76C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336c831	E7E7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336c831	E7E7	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336c934	E815	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336c934	E815	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336c935	E819	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336c935	E819	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336ca30	E81F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336ca30	E81F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336ca37	E827	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336ca37	E827	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336cb31	E82D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336cb31	E82D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336cb35	E833	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336cb35	E833	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336cc33	E83C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336cc33	E83C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336cd30	E844	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336cd30	E844	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336ce36	E856	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336ce36	E856	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8336d030	E865	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8336d030	E865	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84308535	F92D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84308535	F92D	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84308d31	F97A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84308d31	F97A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84308f38	F996	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84308f38	F996	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309739	F9E8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309739	F9E8	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309838	F9F2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309838	F9F2	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309b34	FA10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309b34	FA10	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309b35	FA12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309b35	FA12	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309b36	FA15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309b36	FA15	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309b39	FA19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309b39	FA19	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309c35	FA22	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309c35	FA22	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309c36	FA25	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309c36	FA25	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84309c38	FA2A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84309c38	FA2A	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318538	FE32	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318538	FE32	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318539	FE45	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318539	FE45	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318633	FE53	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318633	FE53	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318634	FE58	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318634	FE58	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318635	FE67	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318635	FE67	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84318636	FE6C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84318636	FE6C	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	84319535	FF5F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	84319535	FF5F	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gb18030	8431a234	FFE6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+text	gbk	8431a234	FFE6	legacy-mb-schinese/gb18030/gb18030-decoder.any.js
+at 0	GBK	a2e3	20AC	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a8bc	1E3F	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a8bf	01F9	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a989	303E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98a	2FF0	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98b	2FF1	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98c	2FF2	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98d	2FF3	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98e	2FF4	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a98f	2FF5	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a990	2FF6	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a991	2FF7	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a992	2FF8	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a993	2FF9	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a994	2FFA	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	a995	2FFB	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe50	2E81	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe54	2E84	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe55	3473	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe56	3447	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe57	2E88	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe58	2E8B	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5a	359E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5b	361A	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5c	360E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5d	2E8C	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5e	2E97	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe5f	396E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe60	3918	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe62	39CF	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe63	39DF	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe64	3A73	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe65	39D0	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe68	3B4E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe69	3C6E	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe6a	3CE0	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe6b	2EA7	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe6e	2EAA	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe6f	4056	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe70	415F	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe71	2EAE	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe72	4337	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe73	2EB3	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe74	2EB6	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe75	2EB7	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe77	43B1	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe78	43AC	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe79	2EBB	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe7a	43DD	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe7b	44D6	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe7c	4661	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe7d	464C	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe80	4723	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe81	4729	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe82	477C	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe83	478D	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe84	2ECA	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe85	4947	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe86	497A	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe87	497D	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe88	4982	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe89	4983	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8a	4985	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8b	4986	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8c	499F	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8d	499B	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8e	49B7	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe8f	49B6	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe92	4CA3	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe93	4C9F	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe94	4CA0	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe95	4CA1	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe96	4C77	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe97	4CA2	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe98	4D13	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe99	4D14	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9a	4D15	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9b	4D16	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9c	4D17	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9d	4D18	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9e	4D19	legacy-mb-schinese/gbk/gbk-decoder.any.js
+at 0	GBK	fe9f	4DAE	legacy-mb-schinese/gbk/gbk-decoder.any.js
+text	euc-jp	b0	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0b5b0	5727 FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0b0b0	65ED FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	ff	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0b5ff	5727 FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	91	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0b591	5727 FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b031	FFFD 0031	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0ff	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	b0a0	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	euc-jp	a2b9	FFFD	legacy-mb-japanese/euc-jp/eucjp-decode-errors.html
+text	iso-2022-jp	0e244279561b2842	FFFD 0024 0042 0079 0056	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b284a0f1b2842	FFFD	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b2849651b2842	FFFD	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b24427f561b2842	FFFD FFFD	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b244224741b2842	FFFD	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b2442797f1b2842	FFFD	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b6579561b2842	FFFD 0065 0079 0056	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	iso-2022-jp	1b246579561b2842	FFFD 0024 0065 0079 0056	legacy-mb-japanese/iso-2022-jp/iso2022jp-decode-errors.html
+text	shift_jis	fa	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	fa6efa	4F56 FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	fafafa	6D04 FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	ff	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	a0	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	e1	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	fafaff	6D04 FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	fafd	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	fafe	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	shift_jis	81b5	FFFD	legacy-mb-japanese/shift_jis/sjis-decode-errors.html
+text	euc-kr	b0	FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	b0b5b0	AC20 FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	b0b0b0	AC19 FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	ff	FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	b0b5ff	AC20 FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	b031	FFFD 0031	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	b0ff	FFFD	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	euc-kr	815b	FFFD 005B	legacy-mb-korean/euc-kr/euckr-decode-errors.html
+text	big5	ab	FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	abb5ab	594F FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	ababab	5782 FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	ff	FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	abb5ff	594F FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	ab31	FFFD 0031	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	abff	FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	big5	c8f2	FFFD	legacy-mb-tchinese/big5/big5-decode-errors.html
+text	csiso2022kr	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	csiso2022kr			replacement-encodings.any.js
+text	hz-gb-2312	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	hz-gb-2312			replacement-encodings.any.js
+text	iso-2022-cn	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	iso-2022-cn			replacement-encodings.any.js
+text	iso-2022-cn-ext	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	iso-2022-cn-ext			replacement-encodings.any.js
+text	iso-2022-kr	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	iso-2022-kr			replacement-encodings.any.js
+text	replacement	414243616263313233a0	FFFD	replacement-encodings.any.js
+text	replacement			replacement-encodings.any.js

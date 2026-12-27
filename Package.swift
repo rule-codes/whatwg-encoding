@@ -28,6 +28,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/nist-fips-180", branch: "main"),
         .package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main"),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-8259", branch: "main"),
     ],
     targets: [
         .target(
@@ -44,6 +45,7 @@ let package = Package(
             dependencies: [
                 .target(name: "WHATWG Encoding"),
                 .product(name: "Byte", package: "byte"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
                 .product(
                     name: "NIST FIPS 180",
                     package: "nist-fips-180",
