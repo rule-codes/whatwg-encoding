@@ -6,7 +6,7 @@ struct Generator {
 
     let dated: String
 
-    let entries: [(pointer: Int, scalar: Int)]
+    let entries: [(pointer: UInt32, scalar: UInt32)]
 }
 
 extension Generator {
@@ -14,13 +14,13 @@ extension Generator {
     init(reading name: String) throws(Error) {
         var identifier: String?
         var dated: String?
-        var entries: [(pointer: Int, scalar: Int)] = []
+        var entries: [(pointer: UInt32, scalar: UInt32)] = []
         while let line = readLine() {
             if line.hasPrefix("# Identifier: ") { identifier = String(line.dropFirst(14)) }
             if line.hasPrefix("# Date: ") { dated = String(line.dropFirst(8)) }
             guard !line.isEmpty, !line.hasPrefix("#") else { continue }
             let fields = line.split(separator: "\t")
-            guard fields.count > 1, let pointer = Int(fields[0].drop { $0 == " " }), let scalar = Int(fields[1].dropFirst(2), radix: 16) else {
+            guard fields.count > 1, let pointer = UInt32(fields[0].drop { $0 == " " }), let scalar = UInt32(fields[1].dropFirst(2), radix: 16) else {
                 throw .line(line)
             }
             entries.append((pointer, scalar))
@@ -54,19 +54,21 @@ extension Generator {
 
     private var lists: String {
         if isRanges { return list("pointers", entries.map { String($0.pointer) }) + ",\n" + list("scalars", entries.map { hex($0.scalar) }) }
-        var units = Array(repeating: 0, count: (entries.lazy.map(\.pointer).max() ?? 0) + 1)
-        for entry in entries { units[entry.pointer] = entry.scalar }
-        return list("units", units.map(hex))
+        let scalars = Dictionary(entries.lazy.map { ($0.pointer, $0.scalar) }, uniquingKeysWith: { $1 })
+        return list("units", (0...(scalars.keys.max() ?? 0)).map { hex(scalars[$0] ?? 0) })
     }
 
-    private func hex(_ value: Int) -> String {
+    private func hex(_ value: UInt32) -> String {
         let digits = String(value, radix: 16, uppercase: true)
         return "0x" + String(repeating: "0", count: max(0, 4 - digits.count)) + digits
     }
 
     private func list(_ label: String, _ items: [String]) -> String {
-        let rows = stride(from: 0, to: items.count, by: 16).map { start in
-            "                " + items[start..<min(start + 16, items.count)].joined(separator: ", ") + ",\n"
+        var rows: [String] = []
+        var rest = items[...]
+        while !rest.isEmpty {
+            rows.append("                " + rest.prefix(16).joined(separator: ", ") + ",\n")
+            rest = rest.dropFirst(16)
         }
         return "            \(label): [\n" + rows.joined() + "            ]"
     }

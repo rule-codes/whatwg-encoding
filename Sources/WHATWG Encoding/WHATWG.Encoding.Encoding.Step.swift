@@ -7,9 +7,9 @@
 
             let mark: Unicode.Scalar?
 
-            let length: Int
+            let length: UInt8
 
-            init(_ scalar: Unicode.Scalar?, mark: Unicode.Scalar? = nil, length: Int) {
+            init(_ scalar: Unicode.Scalar?, mark: Unicode.Scalar? = nil, length: UInt8) {
                 self.scalar = scalar
                 self.mark = mark
                 self.length = length

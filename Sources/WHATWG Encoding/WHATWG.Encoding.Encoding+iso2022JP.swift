@@ -12,13 +12,13 @@
                     if isAfterEscape { text.unicodeScalars.append("\u{FFFD}") }
                     mode = escaped
                     isAfterEscape = true
-                    rest.removeFirst(3)
+                    rest = rest.dropFirst(3)
                     continue
                 }
-                let step = first == 0x1B ? Step(nil, length: 1) : mode.step(rest)
+                let step = first == 0x1B ? Step(nil, length: 1) : mode.step(first, rest)
                 text.unicodeScalars.append(step.scalar ?? "\u{FFFD}")
                 isAfterEscape = false
-                rest.removeFirst(step.length)
+                rest = rest.dropFirst(Int(step.length))
             }
             return text
         }

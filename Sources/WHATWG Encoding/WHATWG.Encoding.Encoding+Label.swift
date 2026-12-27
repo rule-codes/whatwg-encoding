@@ -1,11 +1,11 @@
+internal import Standard_Library_Extensions
+
 extension WHATWG.Encoding.Encoding {
 
     public init?(label: some StringProtocol) {
         guard
             label.utf8.allSatisfy({ $0 < 0x80 }),
-            let first = label.firstIndex(where: { !Self.isWhitespace($0) }),
-            let last = label.lastIndex(where: { !Self.isWhitespace($0) }),
-            let encoding = Self.encoding(String(label[first...last]).lowercased())
+            let encoding = Self.encoding(Self.trimmed(String(label)).lowercased())
         else { return nil }
         self = encoding
     }
@@ -18,9 +18,12 @@ extension WHATWG.Encoding.Encoding {
         #endif
     }
 
-    private static func isWhitespace(_ character: Character) -> Bool {
-        character == " " || character == "\t" || character == "\n" || character == "\u{0C}" || character == "\r"
-            || character == "\r\n"
+    private static func trimmed(_ label: String) -> String {
+        String(Substring(label.utf8.drop(while: isWhitespace).trimming(suffix: isWhitespace)))
+    }
+
+    private static func isWhitespace(_ octet: UInt8) -> Bool {
+        octet == 0x20 || octet == 0x09 || octet == 0x0A || octet == 0x0C || octet == 0x0D
     }
 
     static let labels: [String: WHATWG.Encoding.Encoding] = [

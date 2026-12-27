@@ -67,15 +67,17 @@ extension WHATWG.Encoding.Encoding {
     }
 
     static func single(_ octet: UInt8, index: [Unicode.Scalar?]) -> Unicode.Scalar {
-        octet < 0x80 ? Unicode.Scalar(octet) : index[Int(octet - 0x80)] ?? "\u{FFFD}"
+        octet < 0x80 ? Unicode.Scalar(octet) : index.dropFirst(Int(octet &- 0x80)).first.flatMap { $0 } ?? "\u{FFFD}"
     }
 
     static func utf16(_ octets: ArraySlice<UInt8>, bigEndian: Bool) -> String {
-        let pairs = stride(from: octets.startIndex, to: octets.endIndex - 1, by: 2).map { position in
-            bigEndian
-                ? UInt16(octets[position]) << 8 | UInt16(octets[position + 1])
-                : UInt16(octets[position + 1]) << 8 | UInt16(octets[position])
+        var units: [UInt16] = []
+        units.reserveCapacity(octets.count / 2)
+        var rest = octets
+        while let first = rest.popFirst(), let second = rest.popFirst() {
+            units.append(bigEndian ? UInt16(first) << 8 | UInt16(second) : UInt16(second) << 8 | UInt16(first))
         }
-        return String(decoding: pairs, as: UTF16.self) + (octets.count % 2 == 1 ? "\u{FFFD}" : "")
+        let isCutShort = octets.count % 2 == 1 && units.last.map(UTF16.isLeadSurrogate) != true
+        return String(decoding: units, as: UTF16.self) + (isCutShort ? "\u{FFFD}" : "")
     }
 }

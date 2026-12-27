@@ -27,6 +27,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/whatwg-publications", branch: "main"),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/nist-fips-180", branch: "main"),
+        .package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main"),
     ],
     targets: [
         .target(
@@ -34,6 +35,7 @@ let package = Package(
             dependencies: [
                 .product(name: "WHATWG", package: "whatwg-publications"),
                 .product(name: "Byte", package: "byte"),
+                .product(name: "Standard Library Extensions", package: "standard-library-extensions"),
             ]
         ),
         .executableTarget(name: "WHATWG Encoding Generator"),

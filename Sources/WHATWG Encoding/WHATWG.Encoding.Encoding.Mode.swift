@@ -25,8 +25,7 @@
             }
         }
 
-        func step(_ rest: ArraySlice<UInt8>) -> WHATWG.Encoding.Encoding.Step {
-            let lead = rest[rest.startIndex]
+        func step(_ lead: UInt8, _ rest: ArraySlice<UInt8>) -> WHATWG.Encoding.Encoding.Step {
             switch self {
             case .ascii, .roman:
                 guard lead < 0x80, lead != 0x0E, lead != 0x0F else { return .init(nil, length: 1) }
@@ -38,14 +37,14 @@
 
             case .katakana:
                 guard 0x21...0x5F ~= lead else { return .init(nil, length: 1) }
-                return .init(Unicode.Scalar(0xFF61 + UInt32(lead - 0x21)), length: 1)
+                return .init(Unicode.Scalar(0xFF61 + UInt32(lead &- 0x21)), length: 1)
 
             case .jis0208:
                 guard 0x21...0x7E ~= lead, let trail = rest.dropFirst().first, trail != 0x1B
                 else { return .init(nil, length: 1) }
                 guard 0x21...0x7E ~= trail else { return .init(nil, length: 2) }
                 return .init(
-                    WHATWG.Encoding.Index.jis0208[Int(lead - 0x21) * 94 + Int(trail - 0x21)],
+                    WHATWG.Encoding.Index.jis0208[UInt32(lead &- 0x21) * 94 + UInt32(trail &- 0x21)],
                     length: 2
                 )
             }
