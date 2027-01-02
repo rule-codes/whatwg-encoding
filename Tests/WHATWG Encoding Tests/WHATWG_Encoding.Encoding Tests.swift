@@ -16,7 +16,7 @@ extension `WHATWG.Encoding.Encoding Tests` {
         struct `Edge Case` {}
 
         static func bytes(_ octets: [UInt8]) -> [Byte] {
-            octets.map(Byte.init(bitPattern:))
+            [Byte](bitPatterns: octets)
         }
     }
 }
